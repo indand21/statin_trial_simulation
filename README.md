@@ -108,6 +108,8 @@ published results with the defaults.
 - `R/make_figures.R` — figures and compact export tables
 - `R/validate_project.R` — 28-check integrity, completeness, and statistical-validity audit
 - `R/refine_design.R`, `R/refine_strategic_28.R` — deprecated stubs retained for provenance; their designs are in the main catalogue
+- `R/analysis_enrich_dose_grid.R` — enrichment-by-dose 2x2 factorial (supplementary Table S1); run after the main pipeline
+- `R/analysis_lactone_sensitivity.R` — sensitivity of the 40 mg finding to the muscle-lactone pathway weight (supplementary Table S2); run after the main pipeline
 
 ## Key output files
 
