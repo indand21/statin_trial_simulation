@@ -22,13 +22,13 @@ theme_qsp <- function() {
     )
 }
 
-save_plot <- function(name, plot, width = 9, height = 6) {
+save_plot <- function(name, plot, width = 9, height = 6, dpi = 300) {
   ggsave(
     file.path("outputs/figures", name),
     plot,
     width = width,
     height = height,
-    dpi = 300,
+    dpi = dpi,
     bg = "white"
   )
 }
@@ -87,7 +87,7 @@ p1 <- ggplot() +
     plot.title = element_text(face = "bold", size = 13),
     plot.subtitle = element_text(color = "#44546A")
   )
-save_plot("Figure1_model_architecture.png", p1, 12, 4.8)
+save_plot("Figure1_model_architecture.png", p1, 12, 4.8, dpi = 600)
 
 # Figure 2: mechanistic time course
 qsp <- read_csv("outputs/qsp_reference_timecourse.csv", show_col_types = FALSE)
@@ -133,7 +133,7 @@ p2 <- ggplot(qsp_daily, aes(day, relative_value, color = state)) +
     x = "Day", y = "Relative state", color = NULL
   ) +
   theme_qsp()
-save_plot("Figure2_qsp_timecourse.png", p2, 10, 6)
+save_plot("Figure2_qsp_timecourse.png", p2, 10, 6, dpi = 600)
 
 # Figure 3: model qualification
 qual <- read_csv("outputs/model_qualification.csv", show_col_types = FALSE)
@@ -159,7 +159,7 @@ p3 <- ggplot(qual, aes(observed, predicted, color = passed)) +
     x = "Published target", y = "Model prediction", color = "Within range"
   ) +
   theme_qsp()
-save_plot("Figure3_model_qualification.png", p3, 8, 6.5)
+save_plot("Figure3_model_qualification.png", p3, 8, 6.5, dpi = 600)
 
 # Figure 4: virtual-population distributions
 vpop <- read_csv("outputs/virtual_population.csv", show_col_types = FALSE)
@@ -178,7 +178,7 @@ p4 <- ggplot(vp_long, aes(value)) +
     x = NULL, y = "Virtual patients"
   ) +
   theme_qsp()
-save_plot("Figure4_virtual_population.png", p4, 9, 6.5)
+save_plot("Figure4_virtual_population.png", p4, 9, 6.5, dpi = 600)
 
 # Figure 5: utility frontier
 rank_all <- read_csv("outputs/design_ranking_all.csv", show_col_types = FALSE)
@@ -197,7 +197,7 @@ p5 <- ggplot(
     color = "Design", size = "Population score"
   ) +
   theme_qsp()
-save_plot("Figure5_design_utility_frontier.png", p5, 9, 6)
+save_plot("Figure5_design_utility_frontier.png", p5, 9, 6, dpi = 600)
 
 # Figure 6: scenario utility heatmap at N=150
 utility_all <- read_csv("outputs/design_utility_all.csv", show_col_types = FALSE)
@@ -245,7 +245,7 @@ p7 <- (p7a | p7b) +
     title = "A universal fixed washout is impractical for the slow-recovery tail",
     subtitle = "The model supports no-tablet recovery periods plus individualized extension"
   )
-save_plot("Figure7_washout_analysis.png", p7, 11, 5.5)
+save_plot("Figure7_washout_analysis.png", p7, 11, 5.5, dpi = 600)
 
 # Figure 8: global sensitivity
 sens <- read_csv("outputs/global_sensitivity_indices.csv", show_col_types = FALSE) %>%
@@ -266,7 +266,7 @@ p8 <- ggplot(sens, aes(spearman_rho, label, fill = endpoint)) +
     x = "Spearman sensitivity index", y = NULL, fill = "Endpoint"
   ) +
   theme_qsp()
-save_plot("Figure8_global_sensitivity.png", p8, 10, 7)
+save_plot("Figure8_global_sensitivity.png", p8, 10, 7, dpi = 600)
 
 # Figure 9: final protocol versus StatinWISE reference
 perf <- read_csv("outputs/design_performance_all.csv", show_col_types = FALSE)
@@ -318,7 +318,7 @@ p9 <- ggplot(key_long, aes(scenario, value, fill = design)) +
   ) +
   theme_qsp() +
   theme(axis.text.x = element_text(angle = 35, hjust = 1))
-save_plot("Figure9_operating_characteristics.png", p9, 11, 7)
+save_plot("Figure9_operating_characteristics.png", p9, 11, 7, dpi = 600)
 
 cat("Figures complete\n")
 
