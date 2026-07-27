@@ -28,7 +28,7 @@ save_plot <- function(name, plot, width = 9, height = 6) {
     plot,
     width = width,
     height = height,
-    dpi = 320,
+    dpi = 300,
     bg = "white"
   )
 }
