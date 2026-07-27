@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "statin_trial_simulation: QSP-informed n-of-1 trial design optimization for statin muscle symptoms"
+abstract: >-
+  Quantitative systems pharmacology simulation and clinical-trial-simulation
+  code for optimizing n-of-1 trial designs that separate pharmacological from
+  nocebo statin-associated muscle symptoms.
+type: software
+authors:
+  - family-names: Srinivasan
+    given-names: Anand
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+    email: anandsrinivasan@aiimsbhubaneswar.edu.in
+  - family-names: Alex
+    given-names: Aaja
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+  - family-names: AS
+    given-names: Archana
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+  - family-names: Anil
+    given-names: Abhishek
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+license: MIT
+repository-code: "https://github.com/indand21/statin_trial_simulation"
+year: 2026
