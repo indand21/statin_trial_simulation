@@ -1,0 +1,4 @@
+check,passed,detail
+no_negative_amounts,TRUE,negative cells: 0
+bounded_fraction_states,TRUE,"Mevalonate, reserve, and injury constrained to [0,1]"
+finite_solution,TRUE,All solver outputs finite

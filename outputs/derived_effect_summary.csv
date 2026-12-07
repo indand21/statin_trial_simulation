@@ -1,0 +1,14 @@
+quantity,value,scenario
+"Dose ratio, mean effect 40 mg / 20 mg",1.5546156441444903,susceptible_05
+"Spearman, effect vs repair half-life (responders)",0.42461062068021854,susceptible_05
+"Spearman, effect vs repair half-life (all)",0.5574432214993368,susceptible_05
+"Onset half-life, 10th percentile, responders (days)",6.6182030463994614,susceptible_05
+"Onset half-life, median, responders (days)",10.255265977045962,susceptible_05
+"Onset half-life, 90th percentile, responders (days)",17.95654805929994,susceptible_05
+"Onset half-life, 10th percentile, all (days)",8.109663066932715,susceptible_05
+"Onset half-life, median, all (days)",14.181514622907311,susceptible_05
+"Onset half-life, 90th percentile, all (days)",28.739053262386093,susceptible_05
+"Asymptote captured in 28 days, responders",0.8191166439350308,susceptible_05
+"Asymptote captured in 56 days, responders",0.9506544143236999,susceptible_05
+"Responders, count",198,susceptible_05
+"Responders, proportion",0.0396,susceptible_05

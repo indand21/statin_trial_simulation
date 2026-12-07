@@ -1,0 +1,388 @@
+{
+  "selected": {
+    "design_id": "H",
+    "sample_size": 150,
+    "robust_utility": 0.45153914970771697,
+    "participant_months": 1395.6675427069645,
+    "dropout": 0.4220288888888889
+  },
+  "oc": {
+    "activity_modified": {
+      "power": 0.784,
+      "coverage_28day": 0.86,
+      "coverage_sustained": 0.931,
+      "conclusive": 0.22730666666666666,
+      "duration_months": 9.464699080157686,
+      "participant_months": 1419.704862023653,
+      "dropout": 0.39759333333333335,
+      "analyzable": 0.8248666666666666,
+      "nocebo_rmse": 0.5498395701146381,
+      "sensitivity": 0.1514524873604208
+    },
+    "delayed_onset": {
+      "power": 0.549,
+      "coverage_28day": 0.816,
+      "coverage_sustained": 0.639,
+      "conclusive": 0.22324,
+      "duration_months": 9.485634691195795,
+      "participant_months": 1422.8452036793692,
+      "dropout": 0.3962133333333333,
+      "analyzable": 0.82682,
+      "nocebo_rmse": 0.5448829444544958,
+      "sensitivity": 0.0612234268698278
+    },
+    "exposure_driven": {
+      "power": 0.994,
+      "coverage_28day": 0.627,
+      "coverage_sustained": 0.838,
+      "conclusive": 0.20891333333333334,
+      "duration_months": 9.459572492334647,
+      "participant_months": 1418.9358738501971,
+      "dropout": 0.3982733333333333,
+      "analyzable": 0.8253466666666667,
+      "nocebo_rmse": 0.5555622681243786,
+      "sensitivity": 0.12169828242227283
+    },
+    "homogeneous_small": {
+      "power": 0.953,
+      "coverage_28day": 0.61,
+      "coverage_sustained": 0.691,
+      "conclusive": 0.21021333333333334,
+      "duration_months": 9.46896714848883,
+      "participant_months": 1420.3450722733246,
+      "dropout": 0.39663333333333334,
+      "analyzable": 0.8251066666666667,
+      "nocebo_rmse": 0.5464527361443404,
+      "sensitivity": 0.0037804526452356927
+    },
+    "imperfect_adherence": {
+      "power": 0.612,
+      "coverage_28day": 0.884,
+      "coverage_sustained": 0.926,
+      "conclusive": 0.22131333333333333,
+      "duration_months": 9.455647831800263,
+      "participant_months": 1418.3471747700394,
+      "dropout": 0.3991866666666667,
+      "analyzable": 0.8251333333333334,
+      "nocebo_rmse": 0.5491094141195749,
+      "sensitivity": 0.07375033981177136
+    },
+    "informative_dropout": {
+      "power": 0.643,
+      "coverage_28day": 0.882,
+      "coverage_sustained": 0.932,
+      "conclusive": 0.14523333333333333,
+      "duration_months": 7.563434077967586,
+      "participant_months": 1134.5151116951379,
+      "dropout": 0.6890333333333333,
+      "analyzable": 0.6506133333333334,
+      "nocebo_rmse": 0.5772532723647369,
+      "sensitivity": 0.1128115364554606
+    },
+    "null": {
+      "power": 0.022,
+      "coverage_28day": 0.949,
+      "coverage_sustained": 0.949,
+      "conclusive": 0.23508,
+      "duration_months": 9.49202452912834,
+      "participant_months": 1423.8036793692509,
+      "dropout": 0.3937333333333333,
+      "analyzable": 0.8272266666666667,
+      "nocebo_rmse": 0.5391326868328393,
+      "sensitivity": null
+    },
+    "slow_recovery": {
+      "power": 0.932,
+      "coverage_28day": 0.791,
+      "coverage_sustained": 0.024,
+      "conclusive": 0.22720666666666667,
+      "duration_months": 9.454580814717477,
+      "participant_months": 1418.1871222076215,
+      "dropout": 0.3980533333333333,
+      "analyzable": 0.8240933333333333,
+      "nocebo_rmse": 0.6122452661903673,
+      "sensitivity": 0.15732306884575756
+    },
+    "susceptible_05": {
+      "power": 0.464,
+      "coverage_28day": 0.906,
+      "coverage_sustained": 0.917,
+      "conclusive": 0.22860666666666668,
+      "duration_months": 9.47193517301796,
+      "participant_months": 1420.7902759526937,
+      "dropout": 0.39637333333333336,
+      "analyzable": 0.8260333333333333,
+      "nocebo_rmse": 0.5457838539598112,
+      "sensitivity": 0.18072908656492995
+    },
+    "susceptible_10": {
+      "power": 0.769,
+      "coverage_28day": 0.869,
+      "coverage_sustained": 0.928,
+      "conclusive": 0.22641333333333333,
+      "duration_months": 9.464,
+      "participant_months": 1419.6,
+      "dropout": 0.39687333333333336,
+      "analyzable": 0.82522,
+      "nocebo_rmse": 0.5510511652665507,
+      "sensitivity": 0.17569302379878837
+    },
+    "susceptible_20": {
+      "power": 0.983,
+      "coverage_28day": 0.716,
+      "coverage_sustained": 0.903,
+      "conclusive": 0.2204,
+      "duration_months": 9.452324134910205,
+      "participant_months": 1417.848620236531,
+      "dropout": 0.39912,
+      "analyzable": 0.8245066666666667,
+      "nocebo_rmse": 0.5611875595303011,
+      "sensitivity": 0.16881121003319882
+    },
+    "susceptible_30": {
+      "power": 1.0,
+      "coverage_28day": 0.497,
+      "coverage_sustained": 0.903,
+      "conclusive": 0.21072666666666667,
+      "duration_months": 9.420583442838371,
+      "participant_months": 1413.0875164257554,
+      "dropout": 0.40326,
+      "analyzable": 0.81984,
+      "nocebo_rmse": 0.5755362470795418,
+      "sensitivity": 0.15632391492211195
+    }
+  },
+  "qualification": {
+    "PK_TMAX": {
+      "predicted": 1.9,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "PK_HALF_LIFE": {
+      "predicted": 13.999999999999499,
+      "role": "identity",
+      "passed": "TRUE"
+    },
+    "PK_STEADY_STATE": {
+      "predicted": 2.0,
+      "role": "validation",
+      "passed": "TRUE"
+    },
+    "MUSCLE_LACTONE_ACID": {
+      "predicted": 2.5478472016480054,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "SAMSON_NO_TABLET": {
+      "predicted": 0.8137506215990774,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "SAMSON_PLACEBO": {
+      "predicted": 1.556880581253036,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "SAMSON_STATIN": {
+      "predicted": 1.6238232620918236,
+      "role": "validation",
+      "passed": "TRUE"
+    },
+    "SAMSON_NOCEBO_RATIO": {
+      "predicted": 0.9173621259470408,
+      "role": "validation",
+      "passed": "TRUE"
+    },
+    "STATINWISE_DIFFERENCE": {
+      "predicted": 0.12720505055776962,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "MUSE_DIFFERENCE_40MG": {
+      "predicted": 0.19271726994793184,
+      "role": "calibration",
+      "passed": "TRUE"
+    },
+    "STATINWISE_ANALYZABLE": {
+      "predicted": 0.83155,
+      "role": "calibration",
+      "passed": "FALSE"
+    },
+    "STATINWISE_COMPLETE": {
+      "predicted": 0.59365,
+      "role": "validation",
+      "passed": "TRUE"
+    }
+  },
+  "qualification_roles": {
+    "calibration": 7,
+    "identity": 1,
+    "validation": 4
+  },
+  "vpop_slow_recovery": 0.0826,
+  "vpop_slow_recovery_pct": 8.260000000000002,
+  "washout": {
+    "0": {
+      "median_residual": 1.0,
+      "median_residual_pct": 100.0,
+      "below_5pct": 0.0,
+      "below_5pct_as_percent": 0.0
+    },
+    "7": {
+      "median_residual": 0.6752643230068225,
+      "median_residual_pct": 67.52643230068225,
+      "below_5pct": 0.0,
+      "below_5pct_as_percent": 0.0
+    },
+    "14": {
+      "median_residual": 0.4559819063711358,
+      "median_residual_pct": 45.598190637113575,
+      "below_5pct": 0.0074,
+      "below_5pct_as_percent": 0.74
+    },
+    "21": {
+      "median_residual": 0.30790831391041995,
+      "median_residual_pct": 30.790831391041994,
+      "below_5pct": 0.047,
+      "below_5pct_as_percent": 4.7
+    },
+    "28": {
+      "median_residual": 0.2079194997500019,
+      "median_residual_pct": 20.79194997500019,
+      "below_5pct": 0.1292,
+      "below_5pct_as_percent": 12.920000000000002
+    },
+    "42": {
+      "median_residual": 0.09480753060838712,
+      "median_residual_pct": 9.480753060838712,
+      "below_5pct": 0.3334,
+      "below_5pct_as_percent": 33.339999999999996
+    },
+    "56": {
+      "median_residual": 0.043230519051735555,
+      "median_residual_pct": 4.323051905173555,
+      "below_5pct": 0.5354,
+      "below_5pct_as_percent": 53.54
+    },
+    "84": {
+      "median_residual": 0.008988468176045955,
+      "median_residual_pct": 0.8988468176045955,
+      "below_5pct": 0.7792,
+      "below_5pct_as_percent": 77.92
+    },
+    "112": {
+      "median_residual": 0.001868877894281738,
+      "median_residual_pct": 0.1868877894281738,
+      "below_5pct": 0.8818,
+      "below_5pct_as_percent": 88.18
+    },
+    "168": {
+      "median_residual": 8.079257151269995e-05,
+      "median_residual_pct": 0.008079257151269996,
+      "below_5pct": 0.9528,
+      "below_5pct_as_percent": 95.28
+    },
+    "224": {
+      "median_residual": 3.4927054568691608e-06,
+      "median_residual_pct": 0.00034927054568691606,
+      "below_5pct": 0.973,
+      "below_5pct_as_percent": 97.3
+    }
+  },
+  "search": {
+    "ENR_rho80_top50": {
+      "robust_utility": 0.4627634660012149,
+      "participant_months": 1047.5670170827857,
+      "power_susceptible_10": 0.9575
+    },
+    "DUR56": {
+      "robust_utility": 0.4625167639908587,
+      "participant_months": 1325.9852715724924,
+      "power_susceptible_10": 0.7475
+    },
+    "DOSE40": {
+      "robust_utility": 0.4616653307440808,
+      "participant_months": 1047.0415571616295,
+      "power_susceptible_10": 0.8925
+    },
+    "ENR_rho50_top50": {
+      "robust_utility": 0.4610560824529694,
+      "participant_months": 1046.7684789750328,
+      "power_susceptible_10": 0.9225
+    },
+    "DUR84": {
+      "robust_utility": 0.46027521857289266,
+      "participant_months": 1803.6429040735873,
+      "power_susceptible_10": 0.795
+    },
+    "PER9": {
+      "robust_utility": 0.4580514221767098,
+      "participant_months": 1434.187376806833,
+      "power_susceptible_10": 0.7025
+    },
+    "DUR112": {
+      "robust_utility": 0.45393393914532776,
+      "participant_months": 2197.080924222514,
+      "power_susceptible_10": 0.855
+    },
+    "ENR_rho80_top25": {
+      "robust_utility": 0.4520080449529107,
+      "participant_months": 1045.4723636662286,
+      "power_susceptible_10": 1.0
+    },
+    "REF": {
+      "robust_utility": 0.4503045449865886,
+      "participant_months": 1048.1614651773982,
+      "power_susceptible_10": 0.6575
+    },
+    "ASSESS50": {
+      "robust_utility": 0.4454201354777719,
+      "participant_months": 1047.8041639290407,
+      "power_susceptible_10": 0.685
+    },
+    "WASH14": {
+      "robust_utility": 0.4364050849398561,
+      "participant_months": 1283.455499890495,
+      "power_susceptible_10": 0.6175
+    },
+    "DOSE10": {
+      "robust_utility": 0.4314503579287272,
+      "participant_months": 1048.5035315374507,
+      "power_susceptible_10": 0.305
+    },
+    "WASH28": {
+      "robust_utility": 0.4218880338076433,
+      "participant_months": 1501.2315210249672,
+      "power_susceptible_10": 0.6
+    },
+    "DUR28": {
+      "robust_utility": 0.4185694221045242,
+      "participant_months": 737.8932873412177,
+      "power_susceptible_10": 0.4475
+    },
+    "PER3": {
+      "robust_utility": 0.4163777394054093,
+      "participant_months": 579.2655223390276,
+      "power_susceptible_10": 0.4675
+    },
+    "ASSESS25": {
+      "robust_utility": 0.4036224750753101,
+      "participant_months": 1047.3795992115638,
+      "power_susceptible_10": 0.5475
+    },
+    "WASH56": {
+      "robust_utility": 0.3872258732958193,
+      "participant_months": 1884.617006132282,
+      "power_susceptible_10": 0.5875
+    },
+    "DUR14": {
+      "robust_utility": 0.37315559629391076,
+      "participant_months": 390.31515549715283,
+      "power_susceptible_10": 0.16
+    }
+  },
+  "surrogate": {
+    "steady_state_max_rel_error_pct": 0.002223216892250665,
+    "onset_max_abs_error_days": 1.8824561088572693
+  }
+}

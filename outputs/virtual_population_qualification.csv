@@ -1,0 +1,10 @@
+characteristic,target,predicted,tolerance,passed
+"Age, mean",69,68.90440478237026,3,TRUE
+"Female, proportion",0.43,0.426,0.08,TRUE
+"Body mass, mean",79,78.85550157120153,6,TRUE
+"Baseline symptom, mean",0.8,0.8137506215990774,0.15,TRUE
+"Nocebo effect, mean",0.74,0.7431299596539586,0.15,TRUE
+"Repair half-life, median",12,12.357104299591711,4,TRUE
+"Slow recovery >30 d, proportion",0.05,0.0826,0.03,FALSE
+"PK multiplier, geometric mean",1,1.0047543971841957,0.15,TRUE
+"Muscle lactone/acid, median",2.5,2.498566271237196,0.7,TRUE

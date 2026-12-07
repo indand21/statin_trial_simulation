@@ -1,0 +1,4 @@
+"quantity","model_median","model_lo","model_hi","observed","obs_percentile","within_95pi"
+"difference",0.114625243817372,-0.000178560935591612,0.229101713255022,-0.11,0,FALSE
+"analyzable",0.835,0.78,0.885,0.755,0.003,FALSE
+"complete",0.595,0.52,0.665,0.57,0.28,TRUE

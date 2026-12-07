@@ -185,8 +185,11 @@ global_sensitivity_analysis <- function(n = 3000, seed = 8128) {
   pars$residual_after_28 <- exp(
     -log(2) * 28 / pars$repair_half_days
   )
-  neff <- pars$assessment_days * (1 - pars$rho) / (1 + pars$rho)
-  period_sd <- sqrt(pars$daily_sd^2 / pmax(1.25, neff) + 0.28^2)
+  # Exact standard deviation of a period mean of first-order autoregressive
+  # scores, the same function the trial simulator uses. Corrected in
+  # revision 1: this screen previously used the large-sample design effect,
+  # which trial_designs.R documents as materially wrong for short windows.
+  period_sd <- period_mean_sd(pars$daily_sd, pars$rho, pars$assessment_days)
   pars$classification_signal <- pars$effect_at_day28 /
     sqrt(2 * period_sd^2 / 2)
   pars$dropout_risk_6mo <- 1 - exp(

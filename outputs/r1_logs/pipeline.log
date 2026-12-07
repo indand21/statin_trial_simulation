@@ -1,0 +1,135 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+Warning message:
+package 'deSolve' was built under R version 4.5.3 
+Warning message:
+package 'lhs' was built under R version 4.5.3 
+1/6 Simulating and checking the mechanistic PK-QSP model
+2/6 Generating and qualifying the virtual population
+3/6 Running global parameter sensitivity analysis
+4/6 Simulating candidate trial designs
+  Scenario null                  design A
+  Scenario null                  design B
+  Scenario null                  design C
+  Scenario null                  design D
+  Scenario null                  design E
+  Scenario null                  design F
+  Scenario null                  design G
+  Scenario null                  design H
+  Scenario null                  design I
+  Scenario null                  design J
+  Scenario homogeneous_small     design A
+  Scenario homogeneous_small     design B
+  Scenario homogeneous_small     design C
+  Scenario homogeneous_small     design D
+  Scenario homogeneous_small     design E
+  Scenario homogeneous_small     design F
+  Scenario homogeneous_small     design G
+  Scenario homogeneous_small     design H
+  Scenario homogeneous_small     design I
+  Scenario homogeneous_small     design J
+  Scenario susceptible_05        design A
+  Scenario susceptible_05        design B
+  Scenario susceptible_05        design C
+  Scenario susceptible_05        design D
+  Scenario susceptible_05        design E
+  Scenario susceptible_05        design F
+  Scenario susceptible_05        design G
+  Scenario susceptible_05        design H
+  Scenario susceptible_05        design I
+  Scenario susceptible_05        design J
+  Scenario susceptible_10        design A
+  Scenario susceptible_10        design B
+  Scenario susceptible_10        design C
+  Scenario susceptible_10        design D
+  Scenario susceptible_10        design E
+  Scenario susceptible_10        design F
+  Scenario susceptible_10        design G
+  Scenario susceptible_10        design H
+  Scenario susceptible_10        design I
+  Scenario susceptible_10        design J
+  Scenario susceptible_20        design A
+  Scenario susceptible_20        design B
+  Scenario susceptible_20        design C
+  Scenario susceptible_20        design D
+  Scenario susceptible_20        design E
+  Scenario susceptible_20        design F
+  Scenario susceptible_20        design G
+  Scenario susceptible_20        design H
+  Scenario susceptible_20        design I
+  Scenario susceptible_20        design J
+  Scenario susceptible_30        design A
+  Scenario susceptible_30        design B
+  Scenario susceptible_30        design C
+  Scenario susceptible_30        design D
+  Scenario susceptible_30        design E
+  Scenario susceptible_30        design F
+  Scenario susceptible_30        design G
+  Scenario susceptible_30        design H
+  Scenario susceptible_30        design I
+  Scenario susceptible_30        design J
+  Scenario exposure_driven       design A
+  Scenario exposure_driven       design B
+  Scenario exposure_driven       design C
+  Scenario exposure_driven       design D
+  Scenario exposure_driven       design E
+  Scenario exposure_driven       design F
+  Scenario exposure_driven       design G
+  Scenario exposure_driven       design H
+  Scenario exposure_driven       design I
+  Scenario exposure_driven       design J
+  Scenario delayed_onset         design A
+  Scenario delayed_onset         design B
+  Scenario delayed_onset         design C
+  Scenario delayed_onset         design D
+  Scenario delayed_onset         design E
+  Scenario delayed_onset         design F
+  Scenario delayed_onset         design G
+  Scenario delayed_onset         design H
+  Scenario delayed_onset         design I
+  Scenario delayed_onset         design J
+  Scenario slow_recovery         design A
+  Scenario slow_recovery         design B
+  Scenario slow_recovery         design C
+  Scenario slow_recovery         design D
+  Scenario slow_recovery         design E
+  Scenario slow_recovery         design F
+  Scenario slow_recovery         design G
+  Scenario slow_recovery         design H
+  Scenario slow_recovery         design I
+  Scenario slow_recovery         design J
+  Scenario activity_modified     design A
+  Scenario activity_modified     design B
+  Scenario activity_modified     design C
+  Scenario activity_modified     design D
+  Scenario activity_modified     design E
+  Scenario activity_modified     design F
+  Scenario activity_modified     design G
+  Scenario activity_modified     design H
+  Scenario activity_modified     design I
+  Scenario activity_modified     design J
+  Scenario informative_dropout   design A
+  Scenario informative_dropout   design B
+  Scenario informative_dropout   design C
+  Scenario informative_dropout   design D
+  Scenario informative_dropout   design E
+  Scenario informative_dropout   design F
+  Scenario informative_dropout   design G
+  Scenario informative_dropout   design H
+  Scenario informative_dropout   design I
+  Scenario informative_dropout   design J
+  Scenario imperfect_adherence   design A
+  Scenario imperfect_adherence   design B
+  Scenario imperfect_adherence   design C
+  Scenario imperfect_adherence   design D
+  Scenario imperfect_adherence   design E
+  Scenario imperfect_adherence   design F
+  Scenario imperfect_adherence   design G
+  Scenario imperfect_adherence   design H
+  Scenario imperfect_adherence   design I
+  Scenario imperfect_adherence   design J
+5/6 Scoring and optimizing designs
+6/6 Writing machine-readable project summary
+Pipeline complete
+pipeline-chain exit 0

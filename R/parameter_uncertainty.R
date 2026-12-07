@@ -89,16 +89,27 @@ qualifies <- function(pars) {
   list(ok = is.finite(m) && m >= -0.36 && m <= 0.14, value = m)
 }
 
+# All perturbations are drawn before the loop. Corrected in revision 1: the
+# submitted script drew them inside the loop with rnorm(), but qualifies() and
+# evaluate_design_fresh() both call set.seed(). After every rejected attempt the
+# generator was therefore in the same state, and the next attempt repeated one
+# parameter set. Of the 24 qualifying draws in the submitted results, 11 were
+# that same set, leaving 14 distinct ones.
+max_attempts <- n_draws * 6
 set.seed(seed)
+perturbation <- matrix(
+  rnorm(max_attempts * length(VARY)), nrow = max_attempts,
+  dimnames = list(NULL, names(VARY))
+)
 results <- list()
 z <- 1
 accepted <- 0
 attempt <- 0
-while (accepted < n_draws && attempt < n_draws * 6) {
+while (accepted < n_draws && attempt < max_attempts) {
   attempt <- attempt + 1
   pars <- default_parameters()
   for (nm in names(VARY)) {
-    pars[[nm]] <- pars[[nm]] * exp(rnorm(1, 0, VARY[[nm]]))
+    pars[[nm]] <- pars[[nm]] * exp(perturbation[attempt, nm] * VARY[[nm]])
   }
   q <- qualifies(pars)
   if (!q$ok) next
@@ -125,6 +136,7 @@ while (accepted < n_draws && attempt < n_draws * 6) {
     add_design_utility(perf, contenders, analysis = "adjusted")
   )
   rk$draw <- accepted
+  rk$attempt <- attempt
   rk$statinwise <- q$value
   results[[z]] <- rk
   z <- z + 1

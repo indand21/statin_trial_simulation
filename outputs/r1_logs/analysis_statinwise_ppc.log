@@ -1,0 +1,14 @@
+Warning messages:
+exit 0
+age 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'deSolve' was built under R version 4.5.3 
+Warning message:
+package 'lhs' was built under R version 4.5.3 
+
+=== StatinWISE posterior-predictive check (design A, N=200, reps=1000) ===
+difference   model predictive: median 0.115 [-0.000, 0.229]; observed -0.110 -> percentile 0%, OUTSIDE 95% PI
+analyzable   model predictive: median 0.835 [0.780, 0.885]; observed 0.755 -> percentile 0%, OUTSIDE 95% PI
+complete     model predictive: median 0.595 [0.520, 0.665]; observed 0.570 -> percentile 28%, within 95% PI
+
+wrote outputs/analysis_statinwise_ppc.csv

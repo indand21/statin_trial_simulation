@@ -13,6 +13,40 @@ external input data (all parameters and evidence anchors are defined in code),
 runs from a fixed random seed, and ships an automated integrity-and-validity
 audit so results can be independently verified.
 
+## Corrections (December 2026)
+
+Two errors in the code as first released were found while revising the
+associated manuscript. Both are fixed in this version, and every result in
+`outputs/` was regenerated with the corrected code.
+
+1. **Population-level analysis (`R/adjusted_analysis.R`).** Participant means
+   were computed in order of first appearance but matched to participants in
+   numerical order. Whenever a participant's first period was missing, later
+   participants had another participant's mean subtracted. The design matrix,
+   which can be exactly singular, is now solved by a pivoted QR decomposition
+   that drops aliased nuisance terms instead of by `solve()`.
+2. **Parameter uncertainty (`R/parameter_uncertainty.R`).** Random draws were
+   made inside a loop whose called functions reset the random-number generator,
+   so after each rejected draw the same parameter set was drawn again. Of the
+   24 qualifying draws first reported, 14 were distinct. Perturbations are now
+   drawn before the loop, and the analysis uses 40 distinct parameter sets.
+
+For the selected design (six 56-day periods, 150 participants), which is
+unchanged:
+
+| Quantity | First release | Corrected |
+|---|---|---|
+| Type I error rate | 2.0% | 2.2% |
+| Power at 5%, 10%, 20% susceptible | 50.4%, 79.1%, 98.9% | 46.4%, 76.9%, 98.3% |
+| Coverage of the long-term effect, slow recovery | 27.5% | 2.4% |
+| Responder sensitivity | 17.6% | 17.6% |
+
+The earlier finding that an analysis without the carryover covariate loses
+coverage and power was largely an artefact of error 1 and does not hold.
+`R/optimization_sensitivity.R` and `R/validate_project.R` received related
+changes, and `R/make_figures.R` now reads the selected design from the pipeline
+output instead of a hard-coded label.
+
 ## Requirements
 
 - **R ≥ 4.1** (tested with base R; no compilation required)
@@ -46,11 +80,21 @@ Rscript R/verify_surrogate.R      # 2. agreement of the reduced model with the f
 Rscript R/design_search.R         # 3. search over duration, periods, washout, dose, assessment fraction, enrichment
 Rscript R/weight_sensitivity.R    # 4. sensitivity of the recommendation to the utility weights
 Rscript R/parameter_uncertainty.R # 5. propagation of mechanistic parameter uncertainty into the ranking
-Rscript R/make_figures.R          # 6. figures and compact export tables
-Rscript R/validate_project.R      # 7. 28-check integrity and statistical-validity audit
+Rscript R/export_derived_effects.R        # 6. per-participant derived effects and summaries
+Rscript R/analysis_enrich_dose_grid.R     # 7. enrichment-by-dose factorial
+Rscript R/analysis_lactone_sensitivity.R  # 8. lactone-pathway weight sensitivity
+Rscript R/analysis_statinwise_ppc.R       # 9. StatinWISE posterior-predictive check
+Rscript R/make_figures.R          # 10. figures and compact export tables
+Rscript R/validate_project.R      # 11. 28-check integrity and statistical-validity audit
 ```
 
-All results are written to `outputs/` (created automatically; git-ignored).
+The analyses added in revision 1 run after these, in the order listed in
+`run_all.sh`; see the code map below.
+
+All results are written to `outputs/`. The results from the corrected code are
+committed there, except the large replicate caches (`*.rds`), which the
+pipeline regenerates. `outputs/r1_logs/` holds the console logs of the runs
+that produced them.
 
 ## Verify the results
 
@@ -111,6 +155,16 @@ published results with the defaults.
 - `R/analysis_enrich_dose_grid.R` — enrichment-by-dose 2x2 factorial (supplementary Table S1); run after the main pipeline
 - `R/analysis_lactone_sensitivity.R` — sensitivity of the 40 mg finding to the muscle-lactone pathway weight (supplementary Table S2); run after the main pipeline
 - `R/analysis_statinwise_ppc.R` — StatinWISE operating-characteristic posterior-predictive check (supplementary Table S3); run after the main pipeline
+- `R/export_derived_effects.R` — writes each participant's derived effect and onset kinetics, and the scalar summaries quoted in the manuscript
+
+Analyses added in revision 1 (run after the main pipeline; all share `R/r1_common.R`):
+
+- `R/analysis_r1_objectives.R` — individual-level and population-level operating characteristics reported separately, including designs of 8 to 12 weeks
+- `R/analysis_r1_carryover_covariate.R` — four ways of handling carryover in the population-level analysis
+- `R/analysis_r1_borrowing.R` — borrowing information across participants with an empirical-Bayes mixture, and estimation of the prevalence of susceptibility
+- `R/analysis_r1_estimand_horizon.R` — what a finite period estimates, compared with the plateau and 1-, 5- and 10-year averages
+- `R/analysis_r1_component_sensitivity.R`, `R/analysis_r1_component_merge.R` — one-at-a-time changes to components of the mechanistic model (can be split across processes with `QSP_R1_CHUNK="k/n"`)
+- `R/analysis_r1_worked_example.R` — one hypothetical participant followed from the model to the individual result
 
 ## Key output files
 

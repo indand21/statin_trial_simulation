@@ -1,0 +1,21 @@
+Warning message:
+package 'readr' was built under R version 4.5.3 
+Warning message:
+package 'deSolve' was built under R version 4.5.3 
+Warning message:
+package 'lhs' was built under R version 4.5.3 
+Derived-effect export complete
+                                            quantity    value       scenario
+               Dose ratio, mean effect 40 mg / 20 mg   1.5546 susceptible_05
+   Spearman, effect vs repair half-life (responders)   0.4246 susceptible_05
+          Spearman, effect vs repair half-life (all)   0.5574 susceptible_05
+ Onset half-life, 10th percentile, responders (days)   6.6182 susceptible_05
+          Onset half-life, median, responders (days)  10.2553 susceptible_05
+ Onset half-life, 90th percentile, responders (days)  17.9565 susceptible_05
+        Onset half-life, 10th percentile, all (days)   8.1097 susceptible_05
+                 Onset half-life, median, all (days)  14.1815 susceptible_05
+        Onset half-life, 90th percentile, all (days)  28.7391 susceptible_05
+           Asymptote captured in 28 days, responders   0.8191 susceptible_05
+           Asymptote captured in 56 days, responders   0.9507 susceptible_05
+                                   Responders, count 198.0000 susceptible_05
+                              Responders, proportion   0.0396 susceptible_05

@@ -1,0 +1,34 @@
+parameter,value,units,description,source,confidence
+Dose,20,mg once daily,Atorvastatin regimen evaluated in StatinWISE and SAMSON,"Herrett et al., BMJ 2021, doi:10.1136/bmj.n135; Howard et al., JACC 2021, doi:10.1016/j.jacc.2021.07.022",High
+Absorption rate,48.0,day^-1,First-order absorption selected to reproduce a 1-2 hour Tmax,FDA Lipitor label 2024; model calibration,Medium
+Parent plasma half-life,14,hours,Mean parent-drug elimination half-life,FDA Lipitor label 2024,High
+HMGCR inhibitory activity half-life,25 (range 20-30),hours,Longer activity half-life due to active metabolites,FDA Lipitor label 2024,High
+Absolute bioavailability,0.14,fraction,Systemic bioavailability of parent atorvastatin,FDA Lipitor label 2024,High
+Volume of distribution,381,L,Apparent distribution volume used as a physiological plausibility target,FDA Lipitor label 2024,High
+Plasma protein binding,>=98,%,Extent of plasma protein binding,FDA Lipitor label 2024,High
+Lactone-to-acid myotoxic potency,3.0 (uncertain),fold vs acid,Relative in-vitro toxicity of lactone species; used only in structural sensitivity analysis,"Skottheim et al., Eur J Pharm Sci 2008, doi:10.1016/j.ejps.2007.12.009",Medium
+Muscle lactone/acid partition ratio,2.5 (uncertain),ratio,Muscle enrichment of lactone relative to acid species,"Lauritzen et al., Atheroscler Plus 2024, doi:10.1016/j.athplu.2024.01.001",Low
+Mevalonate recovery half-life,1.0 (assumption),days,Turnover of the reduced mevalonate/prenylation state,Model assumption; varied globally,Low
+Metabolic reserve recovery half-life,7.0 (assumption),days,Recovery of latent metabolic reserve,Model assumption; varied globally,Low
+Injury onset time scale,14 (range 7-28),days,Time scale for accumulation of a clinically relevant injury state,MUSE and StatinWISE treatment durations; model assumption,Low
+Typical injury repair half-life,14 (broad VPop distribution),days,Recovery of uncomplicated toxic muscle perturbation,"Hansen et al., Arch Intern Med 2005, doi:10.1001/archinte.165.22.2671; model assumption",Low
+Slow-recovery tail,5% with 45-90 day half-life,days,Minority with prolonged recovery represented by a mixture distribution,Hansen et al. 2005; explicit uncertainty scenario,Low
+Symptom nocebo increment,0.74 on 0-10 scale,VAS points,Placebo minus no-tablet mean from SAMSON after conversion from 0-100 to 0-10,"Howard et al., JACC 2021, doi:10.1016/j.jacc.2021.07.022",High
+Daily symptom autocorrelation,0.65 (calibrated),correlation,Serial correlation in daily symptom reports,Calibrated to SAMSON daily-score persistence,Medium
+Clinically important individual difference,1.0,VAS points,Initial responder threshold from the StatinWISE sample-size premise,"Herrett et al., BMJ 2021, doi:10.1136/bmj.n135",Medium
+Enriched-population responder prevalence,10% base case; 5-30% scenarios,fraction,True pharmacological responder fraction in a prior-SAMS population,MUSE/StatinWISE/CTT evidence synthesis; scenario assumption,Low
+Apparent volume of distribution (V/F),2721 (= 381 / 0.14),L,"Apparent volume actually used by the model, derived from the label volume and bioavailability",FDA Lipitor label 2024 volume and bioavailability,High
+Muscle unbound exposure EC50,0.9917,ng/mL unbound,Unbound muscle exposure giving half-maximal HMG-CoA reductase inhibition,Calibrated to clinical effect size and dose-response,Low
+Fraction of parent converted to lactone,0.18,fraction,Parent-to-lactone conversion fraction,Model assumption,Low
+Fraction of parent converted to active metabolite,0.22,fraction,Parent-to-active-metabolite conversion fraction,Model assumption,Low
+Muscle acid partition coefficient,1.0,ratio,Muscle-to-plasma partitioning of acid species,Model assumption,Low
+Muscle lactone partition coefficient,11.5,ratio,Muscle-to-plasma partitioning of lactone species,Calibrated to the muscle lactone/acid ratio target,Medium
+Mevalonate depletion rate,0.70,day^-1,Rate of mevalonate/prenylation depletion per unit HMGCR inhibition,Model assumption,Low
+Metabolic reserve damage rate,0.12,day^-1,Rate of metabolic reserve depletion per unit prenylation deficit,Model assumption,Low
+Injury formation rate,0.13023,day^-1,Maximal injury accrual rate at unit susceptibility,Calibrated to clinical effect size,Low
+Injury stress EC50,300 (linear regime),stress units,"Pathway stress giving half-maximal injury drive; far above typical stress, so only its ratio to the injury formation rate is identifiable",Structurally unidentifiable from the available targets,Low
+"Pathway-stress weight, mevalonate",0.65,weight,Contribution of prenylation deficit to pathway stress,Model assumption,Low
+"Pathway-stress weight, metabolic reserve",0.35,weight,Contribution of metabolic reserve deficit to pathway stress,Model assumption,Low
+"Pathway-stress weight, muscle lactone",14.975,weight,"Contribution of unbound muscle lactone to pathway stress; the only dose-linear term, and therefore the source of the model's dose-response",Calibrated to dose-response; supported by Lauritzen et al. 2024 and Skottheim et al. 2008,Low
+Symptom Emax on injury,4.2608,VAS points,Maximum symptom contribution attributable to muscle injury,Calibrated to clinical effect size,Low
+Symptom ED50 on injury,0.09998,injury fraction,Injury fraction giving half-maximal symptom contribution,Calibrated to clinical effect size,Low

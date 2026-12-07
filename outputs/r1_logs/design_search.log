@@ -1,0 +1,243 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'lhs' was built under R version 4.5.3 
+4: package 'deSolve' was built under R version 4.5.3 
+  null                 REF
+  null                 DUR14
+  null                 DUR28
+  null                 DUR56
+  null                 DUR84
+  null                 DUR112
+  null                 PER3
+  null                 PER9
+  null                 WASH14
+  null                 WASH28
+  null                 WASH56
+  null                 ASSESS25
+  null                 ASSESS50
+  null                 DOSE10
+  null                 DOSE40
+  null                 ENR_rho50_top50
+  null                 ENR_rho80_top50
+  null                 ENR_rho80_top25
+  homogeneous_small    REF
+  homogeneous_small    DUR14
+  homogeneous_small    DUR28
+  homogeneous_small    DUR56
+  homogeneous_small    DUR84
+  homogeneous_small    DUR112
+  homogeneous_small    PER3
+  homogeneous_small    PER9
+  homogeneous_small    WASH14
+  homogeneous_small    WASH28
+  homogeneous_small    WASH56
+  homogeneous_small    ASSESS25
+  homogeneous_small    ASSESS50
+  homogeneous_small    DOSE10
+  homogeneous_small    DOSE40
+  homogeneous_small    ENR_rho50_top50
+  homogeneous_small    ENR_rho80_top50
+  homogeneous_small    ENR_rho80_top25
+  susceptible_05       REF
+  susceptible_05       DUR14
+  susceptible_05       DUR28
+  susceptible_05       DUR56
+  susceptible_05       DUR84
+  susceptible_05       DUR112
+  susceptible_05       PER3
+  susceptible_05       PER9
+  susceptible_05       WASH14
+  susceptible_05       WASH28
+  susceptible_05       WASH56
+  susceptible_05       ASSESS25
+  susceptible_05       ASSESS50
+  susceptible_05       DOSE10
+  susceptible_05       DOSE40
+  susceptible_05       ENR_rho50_top50
+  susceptible_05       ENR_rho80_top50
+  susceptible_05       ENR_rho80_top25
+  susceptible_10       REF
+  susceptible_10       DUR14
+  susceptible_10       DUR28
+  susceptible_10       DUR56
+  susceptible_10       DUR84
+  susceptible_10       DUR112
+  susceptible_10       PER3
+  susceptible_10       PER9
+  susceptible_10       WASH14
+  susceptible_10       WASH28
+  susceptible_10       WASH56
+  susceptible_10       ASSESS25
+  susceptible_10       ASSESS50
+  susceptible_10       DOSE10
+  susceptible_10       DOSE40
+  susceptible_10       ENR_rho50_top50
+  susceptible_10       ENR_rho80_top50
+  susceptible_10       ENR_rho80_top25
+  susceptible_20       REF
+  susceptible_20       DUR14
+  susceptible_20       DUR28
+  susceptible_20       DUR56
+  susceptible_20       DUR84
+  susceptible_20       DUR112
+  susceptible_20       PER3
+  susceptible_20       PER9
+  susceptible_20       WASH14
+  susceptible_20       WASH28
+  susceptible_20       WASH56
+  susceptible_20       ASSESS25
+  susceptible_20       ASSESS50
+  susceptible_20       DOSE10
+  susceptible_20       DOSE40
+  susceptible_20       ENR_rho50_top50
+  susceptible_20       ENR_rho80_top50
+  susceptible_20       ENR_rho80_top25
+  susceptible_30       REF
+  susceptible_30       DUR14
+  susceptible_30       DUR28
+  susceptible_30       DUR56
+  susceptible_30       DUR84
+  susceptible_30       DUR112
+  susceptible_30       PER3
+  susceptible_30       PER9
+  susceptible_30       WASH14
+  susceptible_30       WASH28
+  susceptible_30       WASH56
+  susceptible_30       ASSESS25
+  susceptible_30       ASSESS50
+  susceptible_30       DOSE10
+  susceptible_30       DOSE40
+  susceptible_30       ENR_rho50_top50
+  susceptible_30       ENR_rho80_top50
+  susceptible_30       ENR_rho80_top25
+  exposure_driven      REF
+  exposure_driven      DUR14
+  exposure_driven      DUR28
+  exposure_driven      DUR56
+  exposure_driven      DUR84
+  exposure_driven      DUR112
+  exposure_driven      PER3
+  exposure_driven      PER9
+  exposure_driven      WASH14
+  exposure_driven      WASH28
+  exposure_driven      WASH56
+  exposure_driven      ASSESS25
+  exposure_driven      ASSESS50
+  exposure_driven      DOSE10
+  exposure_driven      DOSE40
+  exposure_driven      ENR_rho50_top50
+  exposure_driven      ENR_rho80_top50
+  exposure_driven      ENR_rho80_top25
+  delayed_onset        REF
+  delayed_onset        DUR14
+  delayed_onset        DUR28
+  delayed_onset        DUR56
+  delayed_onset        DUR84
+  delayed_onset        DUR112
+  delayed_onset        PER3
+  delayed_onset        PER9
+  delayed_onset        WASH14
+  delayed_onset        WASH28
+  delayed_onset        WASH56
+  delayed_onset        ASSESS25
+  delayed_onset        ASSESS50
+  delayed_onset        DOSE10
+  delayed_onset        DOSE40
+  delayed_onset        ENR_rho50_top50
+  delayed_onset        ENR_rho80_top50
+  delayed_onset        ENR_rho80_top25
+  slow_recovery        REF
+  slow_recovery        DUR14
+  slow_recovery        DUR28
+  slow_recovery        DUR56
+  slow_recovery        DUR84
+  slow_recovery        DUR112
+  slow_recovery        PER3
+  slow_recovery        PER9
+  slow_recovery        WASH14
+  slow_recovery        WASH28
+  slow_recovery        WASH56
+  slow_recovery        ASSESS25
+  slow_recovery        ASSESS50
+  slow_recovery        DOSE10
+  slow_recovery        DOSE40
+  slow_recovery        ENR_rho50_top50
+  slow_recovery        ENR_rho80_top50
+  slow_recovery        ENR_rho80_top25
+  activity_modified    REF
+  activity_modified    DUR14
+  activity_modified    DUR28
+  activity_modified    DUR56
+  activity_modified    DUR84
+  activity_modified    DUR112
+  activity_modified    PER3
+  activity_modified    PER9
+  activity_modified    WASH14
+  activity_modified    WASH28
+  activity_modified    WASH56
+  activity_modified    ASSESS25
+  activity_modified    ASSESS50
+  activity_modified    DOSE10
+  activity_modified    DOSE40
+  activity_modified    ENR_rho50_top50
+  activity_modified    ENR_rho80_top50
+  activity_modified    ENR_rho80_top25
+  informative_dropout  REF
+  informative_dropout  DUR14
+  informative_dropout  DUR28
+  informative_dropout  DUR56
+  informative_dropout  DUR84
+  informative_dropout  DUR112
+  informative_dropout  PER3
+  informative_dropout  PER9
+  informative_dropout  WASH14
+  informative_dropout  WASH28
+  informative_dropout  WASH56
+  informative_dropout  ASSESS25
+  informative_dropout  ASSESS50
+  informative_dropout  DOSE10
+  informative_dropout  DOSE40
+  informative_dropout  ENR_rho50_top50
+  informative_dropout  ENR_rho80_top50
+  informative_dropout  ENR_rho80_top25
+  imperfect_adherence  REF
+  imperfect_adherence  DUR14
+  imperfect_adherence  DUR28
+  imperfect_adherence  DUR56
+  imperfect_adherence  DUR84
+  imperfect_adherence  DUR112
+  imperfect_adherence  PER3
+  imperfect_adherence  PER9
+  imperfect_adherence  WASH14
+  imperfect_adherence  WASH28
+  imperfect_adherence  WASH56
+  imperfect_adherence  ASSESS25
+  imperfect_adherence  ASSESS50
+  imperfect_adherence  DOSE10
+  imperfect_adherence  DOSE40
+  imperfect_adherence  ENR_rho50_top50
+  imperfect_adherence  ENR_rho80_top50
+  imperfect_adherence  ENR_rho80_top25
+
+Design search ranking (N=150, adjusted analysis):
+  design              robust   power10   p-months   dropout
+  ENR_rho80_top50     0.4628     0.958       1048     0.342
+  DUR56               0.4625     0.748       1326     0.423
+  DOSE40              0.4617     0.892       1047     0.341
+  ENR_rho50_top50     0.4611     0.922       1047     0.342
+  DUR84               0.4603     0.795       1804     0.554
+  PER9                0.4581     0.703       1434     0.458
+  DUR112              0.4539     0.855       2197     0.652
+  ENR_rho80_top25     0.4520     1.000       1045     0.344
+  REF                 0.4503     0.657       1048     0.340
+  ASSESS50            0.4454     0.685       1048     0.341
+  WASH14              0.4364     0.618       1283     0.409
+  DOSE10              0.4315     0.305       1049     0.340
+  WASH28              0.4219     0.600       1501     0.469
+  DUR28               0.4186     0.448        738     0.244
+  PER3                0.4164     0.468        579     0.191
+  ASSESS25            0.4036     0.547       1047     0.341
+  WASH56              0.3872     0.588       1885     0.572
+  DUR14               0.3732     0.160        390     0.132
+exit 0

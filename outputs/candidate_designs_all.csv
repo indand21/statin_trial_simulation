@@ -1,0 +1,11 @@
+design_id,design_name,treatment_days,assessment_days,washout_days,periods,baseline_days,adaptive,parallel,no_tablet
+A,Original StatinWISE,56,7,0,6,0,FALSE,FALSE,FALSE
+B,Short replicated crossover,28,28,14,4,0,FALSE,FALSE,FALSE
+C,Abbreviated six-period crossover,28,28,14,6,0,FALSE,FALSE,FALSE
+D,Three-condition n-of-1,28,28,0,6,0,FALSE,FALSE,TRUE
+E,Adaptive three-condition n-of-1,28,28,0,6,14,TRUE,FALSE,TRUE
+F,Parallel-group benchmark,56,56,0,1,0,FALSE,TRUE,FALSE
+G,Strategic 42-day three-condition n-of-1,42,21,0,6,14,FALSE,FALSE,TRUE
+H,Strategic 56-day three-condition n-of-1,56,28,0,6,14,FALSE,FALSE,TRUE
+I,Adaptive strategic 42-day n-of-1,42,21,0,6,14,TRUE,FALSE,TRUE
+J,Strategic 28-day three-condition n-of-1,28,28,0,6,14,FALSE,FALSE,TRUE

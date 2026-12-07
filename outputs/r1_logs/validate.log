@@ -1,0 +1,33 @@
+QSP STATIN MYOPATHY TRIAL DESIGN — PROJECT VALIDATION
+Run: 2026-12-07 05:37:30 IST
+
+PASS  Required project files exist — All present
+PASS  Nine required figures exist — All present
+PASS  Virtual population size — Rows: 5000
+PASS  Model qualification coverage — 11 of 12 benchmarks passed
+PASS  Calibration and validation targets are distinguished — 7 calibration, 1 identity, 4 validation; 4 of 4 held-out targets passed
+PASS  Virtual-population qualification coverage — 8 of 9 checks passed
+PASS  Numerical solver checks — 3 of 3 checks passed
+PASS  Complete design-scenario grid — Rows: 432
+PASS  Complete design ranking — Rows: 36
+PASS  Context-selected design follows the eligibility rules — H N = 150 | best eligible: H N = 150
+PASS  Selected-design scenario coverage — Scenarios: 12
+PASS  Null type-I error and interval coverage — Type-I error 0.019; coverage 0.950
+PASS  Washout grid — Rows: 11
+PASS  Sensitivity endpoints — Endpoints: 4
+PASS  Latent draws are not reused across variables — spearman(pk, dropout) = 0.0103
+PASS  Slow recovery is not determined by responder status — P(slow | latent_risk>0.95) = 0.100 vs 0.088 otherwise
+PASS  Null rejection rate does not drift with sample size — max |slope| per 1000 participants = 0.120 (H)
+PASS  Reduced model tracks the full ODE — steady state 0.0022% relative; onset 1.88 days absolute
+PASS  Effect sizes are mechanistically derived — susceptibility latent drives asymptotic_effect via the ODE
+PASS  Adjusted analysis is calibrated under the null (fixed designs) — max rejection 0.039; min coverage 0.934
+PASS  Adaptive stopping inflation is quantified, not hidden — worst adaptive design E: null rejection 0.053, stop rate 0.105 (fixed designs max 0.039)
+PASS  Slow-recovery coverage of the long-term effect is reported for both analyses — slow-recovery coverage vs long-term-use estimand: unadjusted 0.034, adjusted 0.039
+PASS  Both estimands are reported and distinct — mean truth: 28-day 0.1108 vs sustained 0.2535
+PASS  Weight sensitivity is reported for the selected design — H/150 selected in 44.7% of diffuse weight draws; modal choice H/150
+PASS  Burden weight interval supporting the recommendation is recorded — H/150 selected for burden weight 0.06 to 0.16 (prespecified 0.12)
+PASS  Parameter uncertainty is propagated into the ranking — 40 qualifying draws; leaders P42/P42x9/P56; 28-day design wins 0
+PASS  Undefined classification metrics are not imputed — rows with both metrics undefined: 48
+PASS  No missing critical operating characteristics — Fields: power_or_type1, coverage, dropout_rate, conclusive_individual
+
+OVERALL: PASS (28/28 checks passed) 

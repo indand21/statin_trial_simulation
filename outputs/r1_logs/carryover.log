@@ -1,0 +1,213 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'lhs' was built under R version 4.5.3 
+4: package 'deSolve' was built under R version 4.5.3 
+  null                 W08_2x28
+  null                 W08_4x14
+  null                 W12_4x21
+  null                 W12_6x14
+  null                 W12_3x28_3c
+  null                 W12_6x14_3c
+  null                 W24_6x28
+  null                 W24_6x28_3c
+  null                 W36_6x42_3c
+  null                 W48_6x56
+  null                 W48_6x56_3c
+  null                 W48_6x56_3c_late
+  null                 H
+  homogeneous_small    W08_2x28
+  homogeneous_small    W08_4x14
+  homogeneous_small    W12_4x21
+  homogeneous_small    W12_6x14
+  homogeneous_small    W12_3x28_3c
+  homogeneous_small    W12_6x14_3c
+  homogeneous_small    W24_6x28
+  homogeneous_small    W24_6x28_3c
+  homogeneous_small    W36_6x42_3c
+  homogeneous_small    W48_6x56
+  homogeneous_small    W48_6x56_3c
+  homogeneous_small    W48_6x56_3c_late
+  homogeneous_small    H
+  susceptible_05       W08_2x28
+  susceptible_05       W08_4x14
+  susceptible_05       W12_4x21
+  susceptible_05       W12_6x14
+  susceptible_05       W12_3x28_3c
+  susceptible_05       W12_6x14_3c
+  susceptible_05       W24_6x28
+  susceptible_05       W24_6x28_3c
+  susceptible_05       W36_6x42_3c
+  susceptible_05       W48_6x56
+  susceptible_05       W48_6x56_3c
+  susceptible_05       W48_6x56_3c_late
+  susceptible_05       H
+  susceptible_10       W08_2x28
+  susceptible_10       W08_4x14
+  susceptible_10       W12_4x21
+  susceptible_10       W12_6x14
+  susceptible_10       W12_3x28_3c
+  susceptible_10       W12_6x14_3c
+  susceptible_10       W24_6x28
+  susceptible_10       W24_6x28_3c
+  susceptible_10       W36_6x42_3c
+  susceptible_10       W48_6x56
+  susceptible_10       W48_6x56_3c
+  susceptible_10       W48_6x56_3c_late
+  susceptible_10       H
+  susceptible_20       W08_2x28
+  susceptible_20       W08_4x14
+  susceptible_20       W12_4x21
+  susceptible_20       W12_6x14
+  susceptible_20       W12_3x28_3c
+  susceptible_20       W12_6x14_3c
+  susceptible_20       W24_6x28
+  susceptible_20       W24_6x28_3c
+  susceptible_20       W36_6x42_3c
+  susceptible_20       W48_6x56
+  susceptible_20       W48_6x56_3c
+  susceptible_20       W48_6x56_3c_late
+  susceptible_20       H
+  susceptible_30       W08_2x28
+  susceptible_30       W08_4x14
+  susceptible_30       W12_4x21
+  susceptible_30       W12_6x14
+  susceptible_30       W12_3x28_3c
+  susceptible_30       W12_6x14_3c
+  susceptible_30       W24_6x28
+  susceptible_30       W24_6x28_3c
+  susceptible_30       W36_6x42_3c
+  susceptible_30       W48_6x56
+  susceptible_30       W48_6x56_3c
+  susceptible_30       W48_6x56_3c_late
+  susceptible_30       H
+  exposure_driven      W08_2x28
+  exposure_driven      W08_4x14
+  exposure_driven      W12_4x21
+  exposure_driven      W12_6x14
+  exposure_driven      W12_3x28_3c
+  exposure_driven      W12_6x14_3c
+  exposure_driven      W24_6x28
+  exposure_driven      W24_6x28_3c
+  exposure_driven      W36_6x42_3c
+  exposure_driven      W48_6x56
+  exposure_driven      W48_6x56_3c
+  exposure_driven      W48_6x56_3c_late
+  exposure_driven      H
+  delayed_onset        W08_2x28
+  delayed_onset        W08_4x14
+  delayed_onset        W12_4x21
+  delayed_onset        W12_6x14
+  delayed_onset        W12_3x28_3c
+  delayed_onset        W12_6x14_3c
+  delayed_onset        W24_6x28
+  delayed_onset        W24_6x28_3c
+  delayed_onset        W36_6x42_3c
+  delayed_onset        W48_6x56
+  delayed_onset        W48_6x56_3c
+  delayed_onset        W48_6x56_3c_late
+  delayed_onset        H
+  slow_recovery        W08_2x28
+  slow_recovery        W08_4x14
+  slow_recovery        W12_4x21
+  slow_recovery        W12_6x14
+  slow_recovery        W12_3x28_3c
+  slow_recovery        W12_6x14_3c
+  slow_recovery        W24_6x28
+  slow_recovery        W24_6x28_3c
+  slow_recovery        W36_6x42_3c
+  slow_recovery        W48_6x56
+  slow_recovery        W48_6x56_3c
+  slow_recovery        W48_6x56_3c_late
+  slow_recovery        H
+  activity_modified    W08_2x28
+  activity_modified    W08_4x14
+  activity_modified    W12_4x21
+  activity_modified    W12_6x14
+  activity_modified    W12_3x28_3c
+  activity_modified    W12_6x14_3c
+  activity_modified    W24_6x28
+  activity_modified    W24_6x28_3c
+  activity_modified    W36_6x42_3c
+  activity_modified    W48_6x56
+  activity_modified    W48_6x56_3c
+  activity_modified    W48_6x56_3c_late
+  activity_modified    H
+  informative_dropout  W08_2x28
+  informative_dropout  W08_4x14
+  informative_dropout  W12_4x21
+  informative_dropout  W12_6x14
+  informative_dropout  W12_3x28_3c
+  informative_dropout  W12_6x14_3c
+  informative_dropout  W24_6x28
+  informative_dropout  W24_6x28_3c
+  informative_dropout  W36_6x42_3c
+  informative_dropout  W48_6x56
+  informative_dropout  W48_6x56_3c
+  informative_dropout  W48_6x56_3c_late
+  informative_dropout  H
+  imperfect_adherence  W08_2x28
+  imperfect_adherence  W08_4x14
+  imperfect_adherence  W12_4x21
+  imperfect_adherence  W12_6x14
+  imperfect_adherence  W12_3x28_3c
+  imperfect_adherence  W12_6x14_3c
+  imperfect_adherence  W24_6x28
+  imperfect_adherence  W24_6x28_3c
+  imperfect_adherence  W36_6x42_3c
+  imperfect_adherence  W48_6x56
+  imperfect_adherence  W48_6x56_3c
+  imperfect_adherence  W48_6x56_3c_late
+  imperfect_adherence  H
+
+Selected configuration, by carryover covariate:
+            scenario     mode reject bias_window cover_window cover_sustained
+                null   oracle  0.022      -0.003        0.949           0.949
+                null   offset  0.022      -0.003        0.949           0.949
+                null feasible  0.056      -0.004        0.869           0.869
+                null     none  0.022      -0.003        0.949           0.949
+   homogeneous_small   oracle  0.953      -0.011        0.946           0.691
+   homogeneous_small   offset  0.963      -0.005        0.953           0.724
+   homogeneous_small feasible  0.913      -0.006        0.889           0.674
+   homogeneous_small     none  0.949      -0.011        0.949           0.691
+      susceptible_05   oracle  0.464      -0.010        0.952           0.917
+      susceptible_05   offset  0.503      -0.004        0.953           0.935
+      susceptible_05 feasible  0.512      -0.004        0.889           0.863
+      susceptible_05     none  0.488      -0.007        0.954           0.930
+      susceptible_10   oracle  0.769      -0.012        0.973           0.928
+      susceptible_10   offset  0.790      -0.004        0.981           0.946
+      susceptible_10 feasible  0.773      -0.004        0.935           0.892
+      susceptible_10     none  0.774      -0.008        0.977           0.938
+      susceptible_20   oracle  0.983      -0.019        0.975           0.903
+      susceptible_20   offset  0.985      -0.007        0.987           0.942
+      susceptible_20 feasible  0.967      -0.010        0.938           0.888
+      susceptible_20     none  0.984      -0.014        0.980           0.917
+      susceptible_30   oracle  1.000      -0.023        0.984           0.903
+      susceptible_30   offset  1.000      -0.006        0.992           0.954
+      susceptible_30 feasible  1.000      -0.010        0.968           0.892
+      susceptible_30     none  1.000      -0.017        0.989           0.918
+     exposure_driven   oracle  0.994      -0.016        0.971           0.838
+     exposure_driven   offset  0.998      -0.005        0.981           0.886
+     exposure_driven feasible  0.986      -0.006        0.942           0.815
+     exposure_driven     none  0.996      -0.012        0.972           0.854
+       delayed_onset   oracle  0.549      -0.006        0.967           0.639
+       delayed_onset   offset  0.569      -0.003        0.965           0.669
+       delayed_onset feasible  0.568      -0.003        0.926           0.644
+       delayed_onset     none  0.562      -0.005        0.965           0.649
+       slow_recovery   oracle  0.932      -0.059        0.880           0.024
+       slow_recovery   offset  0.981      -0.009        0.988           0.180
+       slow_recovery feasible  0.951      -0.024        0.911           0.123
+       slow_recovery     none  0.938      -0.054        0.902           0.032
+   activity_modified   oracle  0.784      -0.011        0.971           0.931
+   activity_modified   offset  0.801      -0.002        0.977           0.953
+   activity_modified feasible  0.765      -0.004        0.932           0.890
+   activity_modified     none  0.795      -0.007        0.975           0.940
+ informative_dropout   oracle  0.643      -0.011        0.962           0.932
+ informative_dropout   offset  0.672      -0.004        0.967           0.943
+ informative_dropout feasible  0.646      -0.004        0.909           0.887
+ informative_dropout     none  0.654      -0.008        0.964           0.936
+ imperfect_adherence   oracle  0.612      -0.010        0.976           0.926
+ imperfect_adherence   offset  0.649      -0.004        0.976           0.949
+ imperfect_adherence feasible  0.606      -0.007        0.921           0.877
+ imperfect_adherence     none  0.633      -0.008        0.978           0.936
+exit 0

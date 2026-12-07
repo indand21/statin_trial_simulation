@@ -1,0 +1,211 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'lhs' was built under R version 4.5.3 
+4: package 'deSolve' was built under R version 4.5.3 
+  null                 W08_2x28
+  null                 W08_4x14
+  null                 W12_4x21
+  null                 W12_6x14
+  null                 W12_3x28_3c
+  null                 W12_6x14_3c
+  null                 W24_6x28
+  null                 W24_6x28_3c
+  null                 W36_6x42_3c
+  null                 W48_6x56
+  null                 W48_6x56_3c
+  null                 W48_6x56_3c_late
+  null                 H
+  homogeneous_small    W08_2x28
+  homogeneous_small    W08_4x14
+  homogeneous_small    W12_4x21
+  homogeneous_small    W12_6x14
+  homogeneous_small    W12_3x28_3c
+  homogeneous_small    W12_6x14_3c
+  homogeneous_small    W24_6x28
+  homogeneous_small    W24_6x28_3c
+  homogeneous_small    W36_6x42_3c
+  homogeneous_small    W48_6x56
+  homogeneous_small    W48_6x56_3c
+  homogeneous_small    W48_6x56_3c_late
+  homogeneous_small    H
+  susceptible_05       W08_2x28
+  susceptible_05       W08_4x14
+  susceptible_05       W12_4x21
+  susceptible_05       W12_6x14
+  susceptible_05       W12_3x28_3c
+  susceptible_05       W12_6x14_3c
+  susceptible_05       W24_6x28
+  susceptible_05       W24_6x28_3c
+  susceptible_05       W36_6x42_3c
+  susceptible_05       W48_6x56
+  susceptible_05       W48_6x56_3c
+  susceptible_05       W48_6x56_3c_late
+  susceptible_05       H
+  susceptible_10       W08_2x28
+  susceptible_10       W08_4x14
+  susceptible_10       W12_4x21
+  susceptible_10       W12_6x14
+  susceptible_10       W12_3x28_3c
+  susceptible_10       W12_6x14_3c
+  susceptible_10       W24_6x28
+  susceptible_10       W24_6x28_3c
+  susceptible_10       W36_6x42_3c
+  susceptible_10       W48_6x56
+  susceptible_10       W48_6x56_3c
+  susceptible_10       W48_6x56_3c_late
+  susceptible_10       H
+  susceptible_20       W08_2x28
+  susceptible_20       W08_4x14
+  susceptible_20       W12_4x21
+  susceptible_20       W12_6x14
+  susceptible_20       W12_3x28_3c
+  susceptible_20       W12_6x14_3c
+  susceptible_20       W24_6x28
+  susceptible_20       W24_6x28_3c
+  susceptible_20       W36_6x42_3c
+  susceptible_20       W48_6x56
+  susceptible_20       W48_6x56_3c
+  susceptible_20       W48_6x56_3c_late
+  susceptible_20       H
+  susceptible_30       W08_2x28
+  susceptible_30       W08_4x14
+  susceptible_30       W12_4x21
+  susceptible_30       W12_6x14
+  susceptible_30       W12_3x28_3c
+  susceptible_30       W12_6x14_3c
+  susceptible_30       W24_6x28
+  susceptible_30       W24_6x28_3c
+  susceptible_30       W36_6x42_3c
+  susceptible_30       W48_6x56
+  susceptible_30       W48_6x56_3c
+  susceptible_30       W48_6x56_3c_late
+  susceptible_30       H
+  exposure_driven      W08_2x28
+  exposure_driven      W08_4x14
+  exposure_driven      W12_4x21
+  exposure_driven      W12_6x14
+  exposure_driven      W12_3x28_3c
+  exposure_driven      W12_6x14_3c
+  exposure_driven      W24_6x28
+  exposure_driven      W24_6x28_3c
+  exposure_driven      W36_6x42_3c
+  exposure_driven      W48_6x56
+  exposure_driven      W48_6x56_3c
+  exposure_driven      W48_6x56_3c_late
+  exposure_driven      H
+  delayed_onset        W08_2x28
+  delayed_onset        W08_4x14
+  delayed_onset        W12_4x21
+  delayed_onset        W12_6x14
+  delayed_onset        W12_3x28_3c
+  delayed_onset        W12_6x14_3c
+  delayed_onset        W24_6x28
+  delayed_onset        W24_6x28_3c
+  delayed_onset        W36_6x42_3c
+  delayed_onset        W48_6x56
+  delayed_onset        W48_6x56_3c
+  delayed_onset        W48_6x56_3c_late
+  delayed_onset        H
+  slow_recovery        W08_2x28
+  slow_recovery        W08_4x14
+  slow_recovery        W12_4x21
+  slow_recovery        W12_6x14
+  slow_recovery        W12_3x28_3c
+  slow_recovery        W12_6x14_3c
+  slow_recovery        W24_6x28
+  slow_recovery        W24_6x28_3c
+  slow_recovery        W36_6x42_3c
+  slow_recovery        W48_6x56
+  slow_recovery        W48_6x56_3c
+  slow_recovery        W48_6x56_3c_late
+  slow_recovery        H
+  activity_modified    W08_2x28
+  activity_modified    W08_4x14
+  activity_modified    W12_4x21
+  activity_modified    W12_6x14
+  activity_modified    W12_3x28_3c
+  activity_modified    W12_6x14_3c
+  activity_modified    W24_6x28
+  activity_modified    W24_6x28_3c
+  activity_modified    W36_6x42_3c
+  activity_modified    W48_6x56
+  activity_modified    W48_6x56_3c
+  activity_modified    W48_6x56_3c_late
+  activity_modified    H
+  informative_dropout  W08_2x28
+  informative_dropout  W08_4x14
+  informative_dropout  W12_4x21
+  informative_dropout  W12_6x14
+  informative_dropout  W12_3x28_3c
+  informative_dropout  W12_6x14_3c
+  informative_dropout  W24_6x28
+  informative_dropout  W24_6x28_3c
+  informative_dropout  W36_6x42_3c
+  informative_dropout  W48_6x56
+  informative_dropout  W48_6x56_3c
+  informative_dropout  W48_6x56_3c_late
+  informative_dropout  H
+  imperfect_adherence  W08_2x28
+  imperfect_adherence  W08_4x14
+  imperfect_adherence  W12_4x21
+  imperfect_adherence  W12_6x14
+  imperfect_adherence  W12_3x28_3c
+  imperfect_adherence  W12_6x14_3c
+  imperfect_adherence  W24_6x28
+  imperfect_adherence  W24_6x28_3c
+  imperfect_adherence  W36_6x42_3c
+  imperfect_adherence  W48_6x56
+  imperfect_adherence  W48_6x56_3c
+  imperfect_adherence  W48_6x56_3c_late
+  imperfect_adherence  H
+There were 25 warnings (use warnings() to see them)
+
+Population level, 10% susceptible scenario (N = 150):
+           design power cover_window cover_sustained half_width
+         W08_2x28 0.143        0.879           0.360      0.129
+         W08_4x14 0.185        0.952           0.234      0.110
+         W12_4x21 0.329        0.935           0.285      0.101
+         W12_6x14 0.252        0.958           0.131      0.092
+      W12_3x28_3c 0.263        0.957           0.585      0.134
+      W12_6x14_3c 0.169        0.949           0.231      0.111
+         W24_6x28 0.605        0.960           0.258      0.085
+      W24_6x28_3c 0.438        0.949           0.367      0.100
+      W36_6x42_3c 0.646        0.971           0.543      0.099
+         W48_6x56 0.839        0.967           0.568      0.087
+      W48_6x56_3c 0.741        0.964           0.690      0.100
+ W48_6x56_3c_late 0.778        0.973           0.920      0.122
+                H 0.769        0.973           0.928      0.123
+
+Individual level, 10% susceptible scenario, posterior probability 0.95:
+           design    se  sens rule_out false_pos dropout
+         W08_2x28 0.665 0.014    0.031     1e-04   0.085
+         W08_4x14 0.612 0.008    0.128     1e-04   0.084
+         W12_4x21 0.543 0.019    0.219     1e-04   0.125
+         W12_6x14 0.504 0.009    0.310     1e-04   0.125
+      W12_3x28_3c 0.666 0.019    0.029     1e-04   0.120
+      W12_6x14_3c 0.616 0.003    0.123     0e+00   0.121
+         W24_6x28 0.415 0.035    0.493     0e+00   0.231
+      W24_6x28_3c 0.508 0.026    0.276     0e+00   0.226
+      W36_6x42_3c 0.459 0.070    0.362     0e+00   0.319
+         W48_6x56 0.355 0.107    0.573     0e+00   0.409
+      W48_6x56_3c 0.434 0.108    0.405     0e+00   0.396
+ W48_6x56_3c_late 0.521 0.170    0.228     1e-04   0.399
+                H 0.521 0.176    0.229     2e-04   0.397
+
+Robust utility:
+        design_id robust_utility mean_participant_months
+      W48_6x56_3c      0.4620599               1326.5926
+ W48_6x56_3c_late      0.4573059               1326.4859
+                H      0.4515391               1395.6675
+      W36_6x42_3c      0.4493528               1048.1465
+         W48_6x56      0.4480592               1320.2340
+         W24_6x28      0.4302992                735.8380
+      W24_6x28_3c      0.4208307                737.7572
+      W12_3x28_3c      0.3878982                395.0563
+         W12_6x14      0.3761857                389.6907
+         W12_4x21      0.3724983                392.1478
+      W12_6x14_3c      0.3710701                390.2784
+         W08_4x14      0.3440148                266.0859
+         W08_2x28      0.3310863                269.3886
+exit 0

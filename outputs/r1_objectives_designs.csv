@@ -1,0 +1,14 @@
+design_id,design_name,treatment_days,assessment_days,washout_days,periods,baseline_days,adaptive,parallel,no_tablet,sequence_type,conditions,trial_weeks,fraction_off_atorvastatin
+W08_2x28,"8 weeks: 2 x 28 d, atorvastatin and placebo",28,28,0,2,0,FALSE,FALSE,FALSE,perm2,2,8,0.5
+W08_4x14,"8 weeks: 4 x 14 d, atorvastatin and placebo",14,14,0,4,0,FALSE,FALSE,FALSE,perm2,2,8,0.5
+W12_4x21,"12 weeks: 4 x 21 d, atorvastatin and placebo",21,21,0,4,0,FALSE,FALSE,FALSE,perm2,2,12,0.5
+W12_6x14,"12 weeks: 6 x 14 d, atorvastatin and placebo",14,14,0,6,0,FALSE,FALSE,FALSE,perm2,2,12,0.5
+W12_3x28_3c,"12 weeks: 3 x 28 d, three conditions",28,28,0,3,0,FALSE,FALSE,TRUE,strategic3,3,12,0.6666666666666666
+W12_6x14_3c,"12 weeks: 6 x 14 d, three conditions",14,14,0,6,0,FALSE,FALSE,TRUE,strategic3,3,12,0.6666666666666666
+W24_6x28,"24 weeks: 6 x 28 d, atorvastatin and placebo",28,28,0,6,0,FALSE,FALSE,FALSE,perm2,2,24,0.5
+W24_6x28_3c,"24 weeks: 6 x 28 d, three conditions",28,28,0,6,0,FALSE,FALSE,TRUE,strategic3,3,24,0.6666666666666666
+W36_6x42_3c,"36 weeks: 6 x 42 d, three conditions",42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,3,36,0.6666666666666666
+W48_6x56,"48 weeks: 6 x 56 d, atorvastatin and placebo",56,56,0,6,0,FALSE,FALSE,FALSE,perm2,2,48,0.5
+W48_6x56_3c,"48 weeks: 6 x 56 d, three conditions, whole period",56,56,0,6,0,FALSE,FALSE,TRUE,strategic3,3,48,0.6666666666666666
+W48_6x56_3c_late,"48 weeks: 6 x 56 d, three conditions, days 29-56",56,28,0,6,0,FALSE,FALSE,TRUE,strategic3,3,48,0.6666666666666666
+H,Selected configuration (catalog design H),56,28,0,6,14,FALSE,FALSE,TRUE,NA,3,50,0.6666666666666666

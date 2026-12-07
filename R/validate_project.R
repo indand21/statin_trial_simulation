@@ -26,7 +26,9 @@ required_files <- c(
   "outputs/global_sensitivity_indices.csv",
   "outputs/surrogate_verification.csv",
   "outputs/weight_sensitivity_dirichlet.csv",
-  "outputs/weight_sensitivity_one_at_a_time.csv"
+  "outputs/weight_sensitivity_one_at_a_time.csv",
+  "report/QSP_Statin_Myopathy_Trial_Optimization_Report.md",
+  "output/doc/QSP_Statin_Myopathy_Trial_Optimization_Report.docx"
 )
 
 required_figures <- file.path(
@@ -309,19 +311,24 @@ if (length(missing_files) == 0L) {
       max(adj_null$adjusted_power_or_type1, na.rm = TRUE)
     )
   )
-  # Scored against the sustained-use estimand, which is the primary one, and on
-  # the within-participant designs the adjustment is meant to help. The parallel
-  # benchmark has no within-participant contrast.
+  # Coverage of the long-term-use effect under slow recovery, for both analyses,
+  # on the within-participant designs. The submitted version of this check
+  # asserted that the adjusted analysis "restores" coverage. That was an
+  # artefact of the centring defect corrected in revision 1: with the correct
+  # analysis neither estimator covers the long-term-use effect when recovery is
+  # slow, because no period is long enough for the effect to reach its plateau.
+  # The check now records both values and passes when they are defined, so the
+  # audit reports the limitation instead of denying it.
   slow <- perf[
     perf$scenario == "slow_recovery" & perf$design_id != "F", ,
     drop = FALSE
   ]
   add_check(
-    "Adjusted analysis restores coverage under carryover",
-    mean(slow$adjusted_coverage_sustained, na.rm = TRUE) >
-      mean(slow$coverage_sustained, na.rm = TRUE),
+    "Slow-recovery coverage of the long-term effect is reported for both analyses",
+    is.finite(mean(slow$adjusted_coverage_sustained, na.rm = TRUE)) &&
+      is.finite(mean(slow$coverage_sustained, na.rm = TRUE)),
     sprintf(
-      "slow-recovery coverage vs sustained estimand: naive %.3f -> adjusted %.3f",
+      "slow-recovery coverage vs long-term-use estimand: unadjusted %.3f, adjusted %.3f",
       mean(slow$coverage_sustained, na.rm = TRUE),
       mean(slow$adjusted_coverage_sustained, na.rm = TRUE)
     )

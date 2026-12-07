@@ -1,0 +1,24 @@
+Warning messages:
+exit 0
+age 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'deSolve' was built under R version 4.5.3 
+Warning message:
+package 'lhs' was built under R version 4.5.3 
+  w_lactone= 0.000  ratio=1.113  power20=0.035  power40=0.032
+  w_lactone= 5.000  ratio=1.549  power20=0.228  power40=0.460
+  w_lactone=10.000  ratio=1.507  power20=0.460  power40=0.777
+  w_lactone=14.975  ratio=1.478  power20=0.645  power40=0.900  <- nominal
+  w_lactone=20.000  ratio=1.456  power20=0.760  power40=0.965
+  w_lactone=30.000  ratio=1.427  power20=0.910  power40=0.998
+
+=== Lactone-weight sensitivity (susceptible_10, N=150, reps=400) ===
+ w_lactone dose_ratio_40_20 power_20mg power_40mg
+     0.000         1.113386     0.0350     0.0325
+     5.000         1.548572     0.2275     0.4600
+    10.000         1.506500     0.4600     0.7775
+    14.975         1.477502     0.6450     0.9000
+    20.000         1.456480     0.7600     0.9650
+    30.000         1.427298     0.9100     0.9975
+
+wrote outputs/analysis_lactone_sensitivity.csv

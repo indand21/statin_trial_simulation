@@ -1,0 +1,67 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'lhs' was built under R version 4.5.3 
+4: package 'deSolve' was built under R version 4.5.3 
+                                                step    value
+                       Unbound muscle exposure index  1.48912
+       Unbound muscle lactone contribution to stress  6.57317
+                        Enzyme inhibition (fraction)  0.60025
+                      Prenylation fraction remaining  0.62259
+                         Metabolic reserve remaining  0.65840
+                                      Pathway stress  6.93804
+                      Steady-state injury (fraction)  0.06319
+         Plateau symptom effect (points, 0-10 scale)  1.64999
+                              Onset half-life (days) 11.37795
+                             Repair half-life (days) 14.00000
+ Non-responder twin: plateau symptom effect (points)  0.06000
+          Non-responder twin: onset half-life (days) 16.09734
+ period condition start_day end_day effect_at_start carryover_covariate
+      1         S        15      70           0.000               0.000
+      2         N        71     126           1.596               0.216
+      3         P       127     182           0.100               0.013
+      4         P       183     238           0.006               0.001
+      5         S       239     294           0.000               0.000
+      6         N       295     350           1.596               0.216
+ mean_pharmacological_in_window expected_score observed_score score_se
+                          1.506          3.046          2.392    0.467
+                          0.216          1.016          0.972    0.467
+                          0.013          1.553          2.374    0.467
+                          0.001          1.541          1.091    0.467
+                          1.506          3.046          3.193    0.467
+                          0.216          1.016          1.263    0.467
+                                              quantity     value classification
+                               Plateau effect (points)   1.64999               
+                                Onset half-life (days)  11.37795               
+                    Share of plateau reached by day 28   0.81837               
+                    Share of plateau reached by day 56   0.96701               
+ Mean share of plateau over days 29-56, first exposure   0.91286               
+            Standard error of one period mean (points)   0.46705               
+             Mean observed score, atorvastatin periods   2.79280               
+                  Mean observed score, placebo periods   1.73239               
+                Mean observed score, no-tablet periods   1.11764               
+       Individual contrast, atorvastatin minus placebo   1.06041               
+                        Standard error of the contrast   0.46705               
+                                        Posterior mean   0.96669               
+                          Posterior standard deviation   0.44593               
+               Posterior probability effect >= 1 point   0.47022   inconclusive
+              Posterior probability |effect| < 1 point   0.52977               
+              Nocebo contrast, placebo minus no tablet   0.61475               
+        Cohort: period coefficient (points per period)  -0.01405               
+                         Cohort: carryover coefficient  -0.60294               
+        Cohort: adjusted contrast for this participant   1.04907               
+                         Cohort: estimated mean effect   0.14206               
+                                Cohort: standard error   0.05551               
+                               Cohort: lower 95% limit   0.03208               
+                               Cohort: upper 95% limit   0.25203               
+                         Cohort: participants analyzed 115.00000               
+        person   design rule_in_95 rule_out_95 rule_in_80 rule_out_80
+     responder selected      0.137       0.002      0.366       0.044
+     responder  12-week      0.003       0.243      0.019       0.648
+ non-responder selected      0.000       0.236      0.001       0.665
+ non-responder  12-week      0.000       0.315      0.001       0.777
+ mean_contrast contrast_se dropout analyzable
+         1.498       0.467   0.401      0.824
+         0.342       0.472   0.131      0.955
+         0.049       0.467   0.382      0.834
+         0.013       0.472   0.115      0.959

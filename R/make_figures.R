@@ -33,6 +33,31 @@ save_plot <- function(name, plot, width = 9, height = 6, dpi = 300) {
   )
 }
 
+# The selected design is read from the pipeline output rather than written into
+# this script. v1 selected design D and the current pipeline selects H, and the
+# stale literal survived here in a figure subtitle and in the design comparison,
+# labelling design D as the context-of-use optimum in published figures.
+selected <- read_csv("outputs/optimized_design.csv", show_col_types = FALSE)
+selected_id <- selected$design_id[[1]]
+# as.integer, because readr returns sample_size as a double and sprintf("%d")
+# rejects a non-integral one.
+selected_n <- as.integer(selected$sample_size[[1]])
+selected_label <- sprintf("Optimized %s (N=%d)", selected_id, selected_n)
+
+# The StatinWISE comparator in Figure 9, held at the sample size it was run at.
+reference_id <- "A"
+reference_n <- 200L
+reference_label <- sprintf("StatinWISE %s (N=%d)", reference_id, reference_n)
+
+# Figure 9 labels rows by design_id alone, so the selected design and the
+# comparator must be different designs, not merely a different design/N pair:
+# if both were design A, every A row would take the selected label and two
+# series would silently collapse into one.
+stopifnot(
+  "the selected design must differ from the StatinWISE comparator" =
+    selected_id != reference_id
+)
+
 # Figure 1: model architecture
 nodes <- data.frame(
   label = c(
@@ -49,11 +74,15 @@ nodes <- data.frame(
     "Clinical", "Clinical", "Observation", "Observation"
   )
 )
+# The injury state drives the daily symptom score directly: in R/qsp_model.R,
+# symptom_biology is a saturable function of injury, while creatine kinase is a
+# separate downstream readout of the same injury. The earlier edge list routed
+# injury to symptoms *through* CK, which asserted that CK causes symptoms.
 edges <- data.frame(
-  x = c(1.35, 2.9, 4.5, 6.1, 7.6, 9.1, 10.7, 10.0, 10.0),
-  xend = c(2.0, 3.6, 5.2, 6.7, 8.2, 9.8, 11.4, 11.4, 11.4),
-  y = c(2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 3.2, 1.25, 0.35),
-  yend = c(2.5, 2.5, 2.5, 2.5, 2.5, 3.2, 2.7, 2.35, 2.2)
+  x = c(1.35, 2.9, 4.5, 6.1, 7.6, 9.1, 9.4, 10.0, 10.0),
+  xend = c(2.0, 3.6, 5.2, 6.7, 8.2, 9.8, 11.2, 11.4, 11.4),
+  y = c(2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 2.5, 1.25, 0.35),
+  yend = c(2.5, 2.5, 2.5, 2.5, 2.5, 3.2, 2.5, 2.35, 2.2)
 )
 p1 <- ggplot() +
   geom_segment(
@@ -75,6 +104,9 @@ p1 <- ggplot() +
     PK = "#B8D9F2", Pathway = "#C7E9C0", Injury = "#FDD0A2",
     Clinical = "#F7B6D2", Observation = "#D9D2E9"
   )) +
+  # The fill legend is wanted, but geom_label draws its text placeholder inside
+  # each key; blanking the label leaves a plain swatch.
+  guides(fill = guide_legend(override.aes = list(label = ""))) +
   coord_cartesian(xlim = c(0.5, 12.5), ylim = c(0, 4), clip = "off") +
   labs(
     title = "Fit-for-purpose atorvastatin PK-QSP-symptom architecture",
@@ -145,12 +177,15 @@ p3 <- ggplot(qual, aes(observed, predicted, color = passed)) +
   ) +
   geom_point(size = 3) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, color = "#586174") +
+  # show.legend = FALSE: the labels inherit the colour aesthetic, which
+  # otherwise adds a stray "a" glyph to every key in the colour legend.
   geom_text(
     aes(label = target_id),
     hjust = -0.08,
     vjust = -0.35,
     size = 2.6,
-    check_overlap = TRUE
+    check_overlap = TRUE,
+    show.legend = FALSE
   ) +
   scale_color_manual(values = c(`TRUE` = "#1B7F3A", `FALSE` = "#B33A3A")) +
   labs(
@@ -182,27 +217,37 @@ save_plot("Figure4_virtual_population.png", p4, 9, 6.5, dpi = 600)
 
 # Figure 5: utility frontier
 rank_all <- read_csv("outputs/design_ranking_all.csv", show_col_types = FALSE)
-rank150 <- rank_all %>% filter(sample_size == 150)
+rank_selected_n <- rank_all %>% filter(sample_size == selected_n)
 p5 <- ggplot(
-  rank150,
+  rank_selected_n,
   aes(mean_participant_months, robust_utility, color = design_id)
 ) +
   geom_point(aes(size = mean_population_score), alpha = 0.9) +
-  geom_text(aes(label = design_id), vjust = -1, size = 3.2) +
+  # show.legend = FALSE: see Figure 3; the inherited colour aesthetic would
+  # otherwise add an "a" glyph to each design key.
+  geom_text(aes(label = design_id), vjust = -1, size = 3.2, show.legend = FALSE) +
   scale_size_continuous(range = c(3, 8)) +
   labs(
-    title = "Design utility versus participant burden at N = 150",
-    subtitle = "Design D is the context-of-use optimum; larger points have stronger population performance",
+    title = sprintf(
+      "Design utility versus participant burden at N = %d", selected_n
+    ),
+    subtitle = sprintf(
+      paste(
+        "Design %s is the context-of-use optimum;",
+        "larger points have stronger population performance"
+      ),
+      selected_id
+    ),
     x = "Mean participant-months", y = "Robust utility",
     color = "Design", size = "Population score"
   ) +
   theme_qsp()
 save_plot("Figure5_design_utility_frontier.png", p5, 9, 6, dpi = 600)
 
-# Figure 6: scenario utility heatmap at N=150
+# Figure 6: scenario utility heatmap at the selected sample size
 utility_all <- read_csv("outputs/design_utility_all.csv", show_col_types = FALSE)
 heat <- utility_all %>%
-  filter(sample_size == 150) %>%
+  filter(sample_size == selected_n) %>%
   mutate(
     design_id = factor(design_id, levels = sort(unique(design_id))),
     scenario = factor(scenario, levels = rev(unique(scenario)))
@@ -212,7 +257,13 @@ p6 <- ggplot(heat, aes(design_id, scenario, fill = utility)) +
   scale_fill_viridis_c(option = "C", limits = c(0, max(heat$utility))) +
   labs(
     title = "Utility stability across biological and operational scenarios",
-    subtitle = "All designs evaluated with 1,000 replicated virtual trials per scenario at N = 150",
+    subtitle = sprintf(
+      paste(
+        "All designs evaluated with 1,000 replicated virtual trials",
+        "per scenario at N = %d"
+      ),
+      selected_n
+    ),
     x = "Design", y = NULL, fill = "Utility"
   ) +
   theme_qsp()
@@ -272,20 +323,22 @@ save_plot("Figure8_global_sensitivity.png", p8, 10, 7, dpi = 600)
 perf <- read_csv("outputs/design_performance_all.csv", show_col_types = FALSE)
 key <- perf %>%
   filter(
-    (design_id == "D" & sample_size == 150) |
-      (design_id == "A" & sample_size == 200)
+    (design_id == selected_id & sample_size == selected_n) |
+      (design_id == reference_id & sample_size == reference_n)
   ) %>%
   filter(scenario %in% c(
     "null", "susceptible_05", "susceptible_10", "susceptible_20",
     "delayed_onset", "slow_recovery", "informative_dropout"
   )) %>%
   mutate(
-    design = ifelse(design_id == "D", "Optimized D (N=150)", "StatinWISE A (N=200)")
+    design = ifelse(design_id == selected_id, selected_label, reference_label)
   )
-write_csv(
-  perf %>% filter(design_id == "D", sample_size == 150),
-  "outputs/optimized_design_operating_characteristics.csv"
-)
+# outputs/optimized_design_operating_characteristics.csv is written by
+# run_pipeline.R from the design it actually selects. This script used to
+# rewrite it from a hard-coded design D, so running the documented command
+# order left the file describing a design the pipeline had not selected and
+# broke the "Selected-design scenario coverage" check in validate_project.R.
+# Figures do not own that file; it is deliberately not written here.
 key_long <- key %>%
   select(
     scenario, design, power_or_type1, coverage,
@@ -307,13 +360,19 @@ p9 <- ggplot(key_long, aes(scenario, value, fill = design)) +
   geom_col(position = position_dodge(width = 0.75), width = 0.68) +
   facet_wrap(~metric, scales = "free_y", ncol = 2) +
   scale_y_continuous(labels = scales::percent) +
-  scale_fill_manual(values = c(
-    "Optimized D (N=150)" = "#2A6FBB",
-    "StatinWISE A (N=200)" = "#F28E2B"
+  scale_fill_manual(values = setNames(
+    c("#2A6FBB", "#F28E2B"),
+    c(selected_label, reference_label)
   )) +
   labs(
     title = "Optimized design versus the StatinWISE reference",
-    subtitle = "The shorter three-condition design improves retention and identifies nocebo, with lower population power in low-prevalence scenarios",
+    # Descriptive rather than interpretive: the previous subtitle described
+    # design D ("the shorter three-condition design improves retention"), which
+    # is not true of the 56-day design the pipeline now selects.
+    subtitle = paste(
+      "Three-condition design versus the two-condition StatinWISE reference,",
+      "each at the sample size it was evaluated at"
+    ),
     x = NULL, y = NULL, fill = NULL
   ) +
   theme_qsp() +

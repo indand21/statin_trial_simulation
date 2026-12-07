@@ -1,0 +1,2 @@
+design_id,design_name,sample_size,mean_utility,p10_utility,minimum_utility,mean_population_score,mean_individual_score,mean_nocebo_score,mean_participant_months,mean_dropout_rate,mean_carryover_gt_5pct,robust_utility,rank
+H,Strategic 56-day three-condition n-of-1,100,0.4762415736930817,0.419094203913865,0.4176819046250698,0.6855,0.17703434925914857,0.6277439436645167,929.911826544021,0.42242999999999997,0.45031166666666667,0.4590973627593167,1

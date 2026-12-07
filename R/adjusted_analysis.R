@@ -15,17 +15,51 @@
 #
 # and returns bS - bP. Participant intercepts are removed by within-participant
 # centring rather than estimated, which is equivalent for this contrast and
-# avoids fitting a mixed model 432,000 times. Standard errors are cluster-robust
-# by participant, so within-participant correlation is respected without
-# assuming a variance structure.
+# avoids fitting a mixed model 432,000 times. Inference is two-stage, described
+# where it is computed below: the standard error is the between-participant
+# standard deviation of participant-level contrasts.
 #
 # No-tablet is the reference condition, so bS - bP is the blinded
 # atorvastatin-minus-placebo contrast and is not contaminated by the open
 # no-tablet periods.
 
+# Correction made in revision 1 (December 2026)
+# ---------------------------------------------
+# Two defects in the submitted version of this function were found while
+# preparing the response to reviewers, and both are fixed below.
+#
+#   1. Participant centring was misaligned. rowsum(reorder = FALSE) returns
+#      groups in order of first appearance, but the result was divided by a
+#      count vector, and indexed, in sorted order. The two orders differ
+#      whenever a participant's first period is unobserved (6% of periods are
+#      missing at random), and from that participant onward each participant
+#      had another participant's mean subtracted. The treatment contrast itself
+#      was still formed within participants, so the estimate stayed centred
+#      under the null, but the nuisance coefficients were not within-participant
+#      estimates.
+#
+#   2. The centred design matrix can be exactly singular, and was inverted with
+#      solve(). In a two-condition design S + P = 1 in every period. In the
+#      strategic three-condition sequences every no-tablet period follows an
+#      atorvastatin period, so the previous-statin indicator equals the
+#      no-tablet indicator. The misaligned centring in (1) happened to hide
+#      both. The matrix is now solved by pivoted QR, which drops an aliased
+#      nuisance term instead of inverting it.
+#
+# `centering = "published"` reproduces the submitted centring so that the size
+# of the correction can be measured (R/analysis_r1_centering_correction.R).
+# Every reported result uses `centering = "correct"`.
+#
+# `nuisance_terms` selects the adjustment terms, so the analysis can be run
+# with the carryover covariate, with a covariate a trial could actually
+# compute, or with period adjustment alone.
+
 adjusted_treatment_effect <- function(
     outcome, condition, observed, carryover,
-    min_participants = 5) {
+    min_participants = 5,
+    nuisance_terms = c("period", "carryover", "prev_statin"),
+    centering = c("correct", "published")) {
+  centering <- match.arg(centering)
   n_subj <- nrow(outcome)
   n_per <- ncol(outcome)
 
@@ -47,12 +81,12 @@ adjusted_treatment_effect <- function(
   usable <- has_s & has_p
   keep <- keep & usable
 
-  if (sum(usable) < min_participants) {
-    return(list(estimate = NA_real_, se = NA_real_, df = NA_real_))
-  }
+  na_out <- list(estimate = NA_real_, se = NA_real_, df = NA_real_)
+  if (sum(usable) < min_participants) return(na_out)
 
   y <- outcome[keep]
   g <- subj_idx[keep]
+  three_condition <- any(condition[keep] == "N")
   X <- cbind(
     S = (condition[keep] == "S") * 1,
     P = (condition[keep] == "P") * 1,
@@ -60,14 +94,20 @@ adjusted_treatment_effect <- function(
     carryover = carryover[keep],
     prev_statin = prev_statin[keep]
   )
+  # No-tablet is the reference condition where it exists. In a two-condition
+  # design placebo is the reference and its column is omitted, because
+  # S + P = 1 in every period.
+  X <- X[, c("S", if (three_condition) "P", nuisance_terms), drop = FALSE]
 
   # Within-participant centring absorbs the participant intercepts.
   # rowsum-based rather than ave(), because this runs once per replicate across
-  # the whole design grid.
-  gi <- match(g, sort(unique(g)))
+  # the whole design grid. reorder = TRUE returns the group sums in index
+  # order, which is the order `cnt` and `gi` use.
+  subjects <- sort(unique(g))
+  gi <- match(g, subjects)
   cnt <- tabulate(gi)
   demean <- function(v) {
-    m <- rowsum(v, gi, reorder = FALSE)
+    m <- rowsum(v, gi, reorder = centering == "correct")
     v - (m / cnt)[gi]
   }
   yw <- demean(y)
@@ -76,18 +116,18 @@ adjusted_treatment_effect <- function(
 
   # Drop columns with no within-participant variation (for example carryover
   # under the null, where it is identically zero).
-  keep_col <- apply(Xw, 2, function(z) sd(z) > 1e-10)
-  if (!all(c("S", "P") %in% names(keep_col)[keep_col])) {
-    return(list(estimate = NA_real_, se = NA_real_, df = NA_real_))
-  }
-  Xw <- Xw[, keep_col, drop = FALSE]
+  varying <- apply(Xw, 2, function(z) stats::sd(z) > 1e-10)
+  if (!isTRUE(varying[["S"]])) return(na_out)
+  Xw <- Xw[, varying, drop = FALSE]
 
-  xtx <- crossprod(Xw)
-  inv <- try(solve(xtx), silent = TRUE)
-  if (inherits(inv, "try-error")) {
-    return(list(estimate = NA_real_, se = NA_real_, df = NA_real_))
-  }
-  beta <- inv %*% crossprod(Xw, yw)
+  # Pivoted QR in the stated column order, treatment first and nuisance terms
+  # after, so that an aliased nuisance term is the one removed.
+  qrx <- qr(Xw, tol = 1e-8)
+  kept <- colnames(Xw)[qrx$pivot[seq_len(qrx$rank)]]
+  if (!"S" %in% kept) return(na_out)
+  beta <- qr.coef(qrx, yw)
+  beta[is.na(beta)] <- 0
+  names(beta) <- colnames(Xw)
 
   # Two-stage inference. The pooled within-regression above supplies the
   # nuisance coefficients (period, carryover, previous treatment) that are
@@ -102,35 +142,33 @@ adjusted_treatment_effect <- function(
   # two-stage form is exact for a balanced within-participant contrast, and the
   # nuisance coefficients are estimated from roughly n*6 observations, so
   # ignoring their uncertainty is negligible by comparison.
-  nm <- colnames(Xw)
-  nuisance <- setdiff(nm, c("S", "P"))
+  nuisance <- setdiff(kept, c("S", "P"))
   y_adj <- y
   if (length(nuisance)) {
-    y_adj <- y - as.vector(
-      X[, nuisance, drop = FALSE] %*% beta[match(nuisance, nm), , drop = FALSE]
-    )
+    y_adj <- y - as.vector(X[, nuisance, drop = FALSE] %*% beta[nuisance])
   }
 
   is_s <- condition[keep] == "S"
   is_p <- condition[keep] == "P"
-  n_s <- rowsum(as.numeric(is_s), gi, reorder = FALSE)
-  n_p <- rowsum(as.numeric(is_p), gi, reorder = FALSE)
-  sum_s <- rowsum(y_adj * is_s, gi, reorder = FALSE)
-  sum_p <- rowsum(y_adj * is_p, gi, reorder = FALSE)
+  n_s <- rowsum(as.numeric(is_s), gi, reorder = TRUE)
+  n_p <- rowsum(as.numeric(is_p), gi, reorder = TRUE)
+  sum_s <- rowsum(y_adj * is_s, gi, reorder = TRUE)
+  sum_p <- rowsum(y_adj * is_p, gi, reorder = TRUE)
 
   ok <- n_s > 0 & n_p > 0
   delta_i <- (sum_s[ok] / n_s[ok]) - (sum_p[ok] / n_p[ok])
   m <- length(delta_i)
-  if (m < min_participants) {
-    return(list(estimate = NA_real_, se = NA_real_, df = NA_real_))
-  }
+  if (m < min_participants) return(na_out)
 
   est <- mean(delta_i)
   se <- stats::sd(delta_i) / sqrt(m)
   list(
     estimate = est,
     se = if (is.finite(se) && se > 0) se else NA_real_,
-    df = max(m - 1, 1)
+    df = max(m - 1, 1),
+    coef = beta,
+    delta_i = delta_i,
+    subject = subjects[ok]
   )
 }
 

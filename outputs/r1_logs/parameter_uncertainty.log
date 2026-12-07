@@ -1,0 +1,55 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'dplyr' was built under R version 4.5.3 
+3: package 'lhs' was built under R version 4.5.3 
+4: package 'deSolve' was built under R version 4.5.3 
+draw  1/40 (attempt 1) StatinWISE 0.0536
+draw  2/40 (attempt 4) StatinWISE 0.0827
+draw  3/40 (attempt 5) StatinWISE 0.1036
+draw  4/40 (attempt 7) StatinWISE 0.0963
+draw  5/40 (attempt 8) StatinWISE 0.0841
+draw  6/40 (attempt 9) StatinWISE 0.1367
+draw  7/40 (attempt 10) StatinWISE 0.0781
+draw  8/40 (attempt 12) StatinWISE 0.0585
+draw  9/40 (attempt 14) StatinWISE 0.0885
+draw 10/40 (attempt 16) StatinWISE 0.0705
+draw 11/40 (attempt 17) StatinWISE 0.1341
+draw 12/40 (attempt 19) StatinWISE 0.0816
+draw 13/40 (attempt 22) StatinWISE 0.1074
+draw 14/40 (attempt 23) StatinWISE 0.1117
+draw 15/40 (attempt 24) StatinWISE 0.0935
+draw 16/40 (attempt 25) StatinWISE 0.0878
+draw 17/40 (attempt 26) StatinWISE 0.0694
+draw 18/40 (attempt 31) StatinWISE 0.0709
+draw 19/40 (attempt 32) StatinWISE 0.1383
+draw 20/40 (attempt 33) StatinWISE 0.0504
+draw 21/40 (attempt 34) StatinWISE 0.0557
+draw 22/40 (attempt 35) StatinWISE 0.1365
+draw 23/40 (attempt 36) StatinWISE 0.0558
+draw 24/40 (attempt 37) StatinWISE 0.1299
+draw 25/40 (attempt 38) StatinWISE 0.0635
+draw 26/40 (attempt 39) StatinWISE 0.0762
+draw 27/40 (attempt 40) StatinWISE 0.0918
+draw 28/40 (attempt 41) StatinWISE 0.0986
+draw 29/40 (attempt 42) StatinWISE 0.1006
+draw 30/40 (attempt 46) StatinWISE 0.1129
+draw 31/40 (attempt 47) StatinWISE 0.0948
+draw 32/40 (attempt 48) StatinWISE 0.0962
+draw 33/40 (attempt 50) StatinWISE 0.0774
+draw 34/40 (attempt 51) StatinWISE 0.0830
+draw 35/40 (attempt 52) StatinWISE 0.1183
+draw 36/40 (attempt 53) StatinWISE 0.1090
+draw 37/40 (attempt 54) StatinWISE 0.1268
+draw 38/40 (attempt 55) StatinWISE 0.0571
+draw 39/40 (attempt 57) StatinWISE 0.1251
+draw 40/40 (attempt 58) StatinWISE 0.1172
+
+Accepted 40 of 58 attempted draws
+
+Robust utility across qualifying parameter sets:
+  design      median       p10       p90      wins mean rank
+  P42         0.4360    0.4297    0.4493      2.5%      2.85
+  P56         0.4474    0.4318    0.4625     72.5%      1.35
+  P42x9       0.4462    0.4353    0.4578     25.0%      1.80
+  P28         0.4141    0.4103    0.4233      0.0%      4.00
+exit 0

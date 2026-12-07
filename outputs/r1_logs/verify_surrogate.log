@@ -1,0 +1,8 @@
+Warning messages:
+1: package 'readr' was built under R version 4.5.3 
+2: package 'deSolve' was built under R version 4.5.3 
+Verifying reduced models against the full ODE
+  steady state: max relative error 0.0022% over 10 matched settings
+  onset half-life: max absolute error 1.882 days
+  verdict: PASS (tolerances 5% and 3.0 days)
+exit 0

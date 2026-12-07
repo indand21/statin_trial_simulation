@@ -1,0 +1,20 @@
+QSP Statin Myopathy Trial Design Optimization
+Completed: 2026-12-07 05:19 IST
+Virtual population: 5000
+Candidate parameter sets: 50000
+Replicated virtual trials per configuration: 1000
+Scenarios: 12
+Candidate designs: 10
+Best robust design: Strategic 56-day three-condition n-of-1
+Best sample size: 150
+Robust utility: 0.4515
+Model-derived washout for 90% below 5% residual: 168 days
+Model-derived washout for 95% below 5% residual: 168 days
+Solver checks passed: TRUE
+VPop checks passed: 8 of 9
+Qualification targets passed: 11 of 12
+
+Interpretation:
+This is a literature-calibrated, fit-for-purpose design-optimization model.
+It is not a regulatory-qualified full PBPK model and does not replace
+prospective clinical qualification or patient-level data calibration.

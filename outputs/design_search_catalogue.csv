@@ -1,0 +1,19 @@
+design_id,design_name,treatment_days,assessment_days,washout_days,periods,baseline_days,adaptive,parallel,no_tablet,sequence_type,dose_mg
+REF,Reference 42-day strategic,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DUR14,Duration 14 d,14,14,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DUR28,Duration 28 d,28,28,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DUR56,Duration 56 d,56,56,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DUR84,Duration 84 d,84,84,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DUR112,Duration 112 d,112,112,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+PER3,Periods 3,42,42,0,3,0,FALSE,FALSE,TRUE,strategic3,20
+PER9,Periods 9,42,42,0,9,0,FALSE,FALSE,TRUE,strategic3,20
+WASH14,Washout 14 d,42,42,14,6,0,FALSE,FALSE,TRUE,strategic3,20
+WASH28,Washout 28 d,42,42,28,6,0,FALSE,FALSE,TRUE,strategic3,20
+WASH56,Washout 56 d,42,42,56,6,0,FALSE,FALSE,TRUE,strategic3,20
+ASSESS25,Assessment last 25%,42,10,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+ASSESS50,Assessment last 50%,42,21,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+DOSE10,Dose 10 mg,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,10
+DOSE40,Dose 40 mg,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,40
+ENR_rho50_top50,ENR_rho50_top50,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+ENR_rho80_top50,ENR_rho80_top50,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,20
+ENR_rho80_top25,ENR_rho80_top25,42,42,0,6,0,FALSE,FALSE,TRUE,strategic3,20

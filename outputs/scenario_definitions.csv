@@ -1,0 +1,13 @@
+scenario,responder_prevalence,effect_model,onset_multiplier,repair_multiplier,dropout_multiplier,adherence_multiplier
+null,0,none,1,1,1,1
+homogeneous_small,1,homogeneous,1,1,1,1
+susceptible_05,0.05,mixture,1,1,1,1
+susceptible_10,0.1,mixture,1,1,1,1
+susceptible_20,0.2,mixture,1,1,1,1
+susceptible_30,0.3,mixture,1,1,1,1
+exposure_driven,0.15,exposure,1,1,1,1
+delayed_onset,0.1,mixture,2.5,1,1,1
+slow_recovery,0.1,mixture,1,4,1,1
+activity_modified,0.1,activity,1,1,1,1
+informative_dropout,0.1,mixture,1,1,2.5,1
+imperfect_adherence,0.1,mixture,1,1,1,0.78
